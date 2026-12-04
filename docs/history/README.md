@@ -11,6 +11,7 @@ Quanto ao conteúdo, preservaram-se as páginas de cada PDF fornecido, normaliza
 > **Como ler a ordem:** A data confirmada de publicação ou atualização, não a numeração da revisão, ordena os registros. Versão principal vigente é a v4, atualizada em 3 de dezembro de 2026; por isso aparece antes dos PDFs v5, datados de 25 de novembro de 2026. O número maior não significa que os PDFs v5 sejam mais recentes. Depois vêm v3 e v2. Em bloco separado ficam os documentos sem número de revisão declarado, pois não há cronologia comprovada entre eles. Ao final fica a reconstrução da primeira formulação. “PDF de origem #” aponta a posição na lista de 22 arquivos recebidos, não um número de versão.
 
 ## Revisão v4
+
 | Versão exata identificada | PDF de origem # | PDF |
 |---|---:|---|
 | Análise em três partes - revisão v4 | 02 | [PDF](analise-em-tres-partes-revisao-v4-fonte-02.pdf) |
@@ -21,23 +22,27 @@ Quanto ao conteúdo, preservaram-se as páginas de cada PDF fornecido, normaliza
 | Relatório analítico - revisão v4 | 14 | [PDF](relatorio-analitico-revisao-v4-fonte-14.pdf) |
 
 ## Revisão v5
+
 | Versão exata identificada | PDF de origem # | PDF |
 |---|---:|---|
 | Análise em três partes - revisão v5 | 03 | [PDF](analise-em-tres-partes-revisao-v5.pdf) |
 | Cálculo em equações - revisão v5 | 06 | [PDF](calculo-em-equacoes-revisao-v5.pdf) |
 
 ## Revisão v3
+
 | Versão exata identificada | PDF de origem # | PDF |
 |---|---:|---|
 | Cálculo em equações - revisão v3 | 04 | [PDF](calculo-em-equacoes-revisao-v3.pdf) |
 
 ## Revisão v2
+
 | Versão exata identificada | PDF de origem # | PDF |
 |---|---:|---|
 | Análise em três partes - revisão matemática v2 | 01 | [PDF](analise-em-tres-partes-revisao-v2.pdf) |
 | Cálculo em equações - revisão v2 | 11 | [PDF](calculo-em-equacoes-revisao-v2.pdf) |
 
 ## Sem número de revisão declarado
+
 > **Ordem não confirmada:** Entre estes PDFs, não há cronologia comprovada. A sequência da tabela não indica ordem temporal nem atribui datas ou números de revisão.
 
 | Versão exata identificada | PDF de origem # | PDF |
@@ -55,9 +60,11 @@ Quanto ao conteúdo, preservaram-se as páginas de cada PDF fornecido, normaliza
 | Cálculo apenas em equações - atualização sem número de revisão declarado | 18 | [PDF](calculo-apenas-equacoes-atualizado-sem-revisao-declarada.pdf) |
 
 ## Primeira formulação
+
 | Registro | PDF |
 |---|---|
 | Primeira formulação, reconstrução histórica a partir da imagem; data original não estabelecida | [PDF](primeira-formulacao-reconstrucao-historica.pdf) |
 
 ## Ressalvas científicas vigentes
-Históricos são os documentos deste arquivo; eles não substituem a série atual. Para a interpretação vigente, consultem-se os [limites de interpretação no README principal](../../README.md#limites-de-interpretação). Em síntese: a correspondência é uma parametrização matemática, não uma derivação de microestados nem uma teoria cosmológica comprovada; a taxa superluminal do raio do horizonte é geométrica, não automaticamente uma velocidade local; 275,3 tP é uma escala instantânea, distinta da integração estimada em cerca de 1,86×10⁴ tP e incompatível com a evolução cosmológica observada se tomada fisicamente; em contextos FRW apropriados, c⁴R/(2G) pode corresponder à energia de Misner–Sharp, desde que os termos termodinâmicos sejam consistentes; a queda de Sfat é uma tensão, não uma violação demonstrada da segunda lei generalizada sem balanço total de entropia; e o teste de λ examina a lei matemática assumida, não a incerteza física nem a cosmologia real.
+
+Históricos são os documentos deste arquivo; eles não substituem a série atual. Para a interpretação vigente, consultem-se os [limites de interpretação no README principal](../../README.md#limites-de-interpretação). Em síntese: a correspondência é uma parametrização matemática, não uma derivação de microestados nem uma teoria cosmológica comprovada; a taxa superluminal do raio do horizonte é geométrica, não automaticamente uma velocidade local; 275,3 tP é uma escala instantânea, distinta da integração estimada em cerca de 1,86×10⁴ tP e incompatível com a evolução cosmológica observada se tomada fisicamente; em contextos FRW apropriados, c⁴R/(2G) pode corresponder à energia de Misner-Sharp, desde que os termos termodinâmicos sejam consistentes; a queda de Sfat é uma tensão, não uma violação demonstrada da segunda lei generalizada sem balanço total de entropia; e o teste de λ examina a lei matemática assumida, não a incerteza física nem a cosmologia real.
