@@ -1,10 +1,10 @@
-# Combinatorial Horizon-Entropy Correspondence: análise em três partes, revisão 4
+# Correspondência combinatória entre horizonte e entropia: análise em três partes, revisão 4
 
 **Revisão matemática completa:** inversões da entropia, termodinâmica condicional, dinâmica integrada e sensibilidade do parâmetro $\lambda$.
 
-A lei postulada produz resultados distintos conforme a inversão utilizada. Na aproximação $n_1$ existe um equilíbrio positivo estável. Na inversão exata $n_*$ existem dois no caso original, um instável e outro estável. Nas trajetórias que tendem ao equilíbrio estável, sua chegada exige tempo infinito; em parte da bacia exata, a borda é alcançada em tempo finito como limite matemático. A integração explícita e a prova global estão apresentadas integralmente abaixo.
+A lei postulada produz resultados distintos conforme a inversão adotada. Na aproximação $n_1$ existe um equilíbrio positivo estável; já na inversão exata $n_*$, dois existem no caso original: um instável, outro estável. Ao equilíbrio estável tendem certas trajetórias, mas só o alcançam em tempo infinito; em parte da bacia exata, chega-se à borda em tempo finito, tomada como limite matemático. A integração explícita e a prova global vêm apresentadas integralmente abaixo.
 
-Ao variar somente o peso da contagem de volume, o teste encontra um limiar $\lambda_c\simeq1,485936$ e coalescência em $x_c\simeq0,555688$. O parâmetro é um instrumento de teste, não uma incerteza física medida. Nenhum desses cálculos, por si, demonstra uma dinâmica cosmológica real. Esta versão preserva as ressalvas e convenções dos textos v3 e acrescenta os passos necessários para verificar as novas conclusões.
+Ao variar somente o peso da contagem de volume, o teste encontra um limiar $\lambda_c\simeq1,485936$ e coalescência em $x_c\simeq0,555688$. O parâmetro é instrumento de teste, não incerteza física medida. Por si sós, esses cálculos não demonstram uma dinâmica cosmológica real. Esta versão preserva as ressalvas e convenções dos textos v3 e acrescenta, isso sim, os passos necessários à verificação das novas conclusões.
 
 ## Parte 1. Área, entropia e inversões
 
@@ -16,7 +16,7 @@ $$
 \ell_P^2=\frac{\hbar G_N}{c^3},\quad t_P=\frac{\ell_P}{c},\quad A_H=4\pi R_H^2,\quad A\equiv\frac{A_H}{4\ell_P^2}=\pi\frac{R_H^2}{\ell_P^2}=\frac{S_{BH}}{k_B}.
 $$
 
-A proposta estatística é $\Omega=\Gamma(n+1)$ e $S_{fat}/k_B=\ln\Omega=\ln\Gamma(n+1)$. É uma hipótese, não uma regra de contagem derivada. Para $n$ não inteiro, a função gama é continuação matemática do fatorial, não um número de estados inteiros automaticamente. $n_0$, $n_1$ e $n_*$ abaixo são soluções de problemas diferentes. A função $W_0$ é o ramo real principal de Lambert, $W_0(z)e^{W_0(z)}=z$.
+A hipótese estatística é $\Omega=\Gamma(n+1)$ e $S_{fat}/k_B=\ln\Omega=\ln\Gamma(n+1)$; regra de contagem derivada, porém, não é: trata-se de uma hipótese. Para $n$ não inteiro, a função gama é a continuação matemática do fatorial; daí não resulta automaticamente um número de estados inteiros. Abaixo, $n_0$, $n_1$ e $n_*$ resolvem problemas diferentes. A função $W_0$ é o ramo real principal de Lambert, $W_0(z)e^{W_0(z)}=z$.
 
 Para $n\to\infty$, a [expansão de Stirling](https://dlmf.nist.gov/5.11.E1) dá
 
@@ -56,7 +56,7 @@ $$
 \ln\Gamma(n_*+1)=A,\qquad A>0.
 $$
 
-Ela é única pois $\ln\Gamma(n+1)$ cresce estritamente para $n\ge1$, já que $\psi(n+1)\ge\psi(2)=1-\gamma>0$. Para $0<n<1$ seu logaritmo é negativo pela estrita convexidade de $\ln\Gamma$ entre $\Gamma(1)=\Gamma(2)=1$. O ramo exato tem $n_*\to1$ quando $A\downarrow0$. Sua derivada satisfaz $dn_*/dA=1/\psi(n_*+1)$ e, por construção, $d(S_{fat}/k_B)/dA=1$.
+A solução é única, pois $\ln\Gamma(n+1)$ cresce estritamente para $n\ge1$, já que $\psi(n+1)\ge\psi(2)=1-\gamma>0$. Para $0<n<1$, seu logaritmo é negativo, pela estrita convexidade de $\ln\Gamma$ entre $\Gamma(1)=\Gamma(2)=1$. Quando $A\downarrow0$, o ramo exato satisfaz $n_*\to1$. Sua derivada satisfaz $dn_*/dA=1/\psi(n_*+1)$ e, por construção, $d(S_{fat}/k_B)/dA=1$.
 
 Em $A$ enorme, uma correção de primeira ordem ao redor de $n_1$ é
 
@@ -81,7 +81,7 @@ Para o exemplo hipotético $A=10^{122}$, com arredondamento:
 | $n_*-n_1$ | $\simeq-0,50333794$ | correção de primeira ordem |
 | primeiro corretivo de $d(S_{fat}/k_B)/dA$ | $4,981838\times10^{-123}$ | no ramo $n_1$ |
 
-A diferença relativa entre $n_*$ e $n_1$ é cerca de $1,38\times10^{-120}$. A precisão numérica da parametrização não fornece uma derivação independente de $n$, de $\Omega$ nem dos microestados.
+A diferença relativa entre $n_*$ e $n_1$ é cerca de $1,38\times10^{-120}$. A precisão numérica da parametrização, contudo, não fornece derivação independente de $n$, de $\Omega$ nem dos microestados.
 
 ## Parte 2. Termodinâmica, qual horizonte?
 
@@ -101,7 +101,7 @@ P_{caminho}=\frac{c^4}{8\pi G_NR_H^2},\qquad
 \frac{P_{caminho}}{\rho_H}=\frac13.
 $$
 
-Essa é uma pressão formal de caminho, dependente da energia, temperatura, volume e convenção adotados, não uma pressão local física estabelecida, nem demonstra radiação ou uma equação de estado. Para o conteúdo de vácuo de de Sitter, $p_{dS}=-\rho_H$ e $w=-1$, com $\rho_H$ entendida como densidade de energia. Há sutilezas de normalização e energia em horizontes cosmológicos, veja a discussão de [Myung](https://arxiv.org/abs/0712.3315). As duas identificações de horizonte não devem ser misturadas.
+Essa pressão é formal e depende da energia, da temperatura, do volume e da convenção adotados; não é uma pressão local física estabelecida, nem demonstra radiação ou uma equação de estado. Para o conteúdo de vácuo de de Sitter, $p_{dS}=-\rho_H$ e $w=-1$, com $\rho_H$ entendida como densidade de energia. Há sutilezas de normalização e energia em horizontes cosmológicos; veja a discussão de [Myung](https://arxiv.org/abs/0712.3315). Não se misturem as duas identificações de horizonte.
 
 ## Parte 3. Contagens e evolução temporal
 
@@ -135,13 +135,13 @@ $$
 \frac{dx}{d\tau}=F(x)=1-\frac{x}{\ln n}.
 $$
 
-O cancelamento de $R_H^2$ não é válido na borda $R_H=0$. O sinal negativo existe no exemplo de raio grande, não em todos os raios positivos. A derivada de entropia satisfaz, para cada ramo,
+O cancelamento de $R_H^2$ não é válido na borda $R_H=0$. O sinal negativo ocorre no exemplo de raio grande, não em todos os raios positivos. A derivada de entropia satisfaz, para cada ramo,
 
 $$
 \frac{dS_{fat}}{dt}=k_B\frac{d(S_{fat}/k_B)}{dA}\frac{2\pi R_H}{\ell_P^2}\frac{dR_H}{dt}.
 $$
 
-No ramo $n_1$ o coeficiente é $\psi(n_1+1)/\ln n_1>0$; no exato é 1. Assim o sinal acompanha o de $dR_H/dt$, mas isso não demonstra uma lei universal para a entropia total ou para o Universo.
+No ramo $n_1$, o coeficiente é $\psi(n_1+1)/\ln n_1>0$; no ramo exato, é 1. Assim, o sinal acompanha o de $dR_H/dt$, mas isso não demonstra uma lei universal para a entropia total ou para o Universo.
 
 ### Equilíbrios de $n_1$ e $n_*$ na lei original
 
@@ -153,7 +153,7 @@ Defina $L_1(x)=1+W_0(\pi x^2/e)$ e $L_*(x)=\ln n_*(\pi x^2)$. Os campos são $F_
 | $n_*$ | 0,165787751073324 | 0,0863484912 | 1,1803225529 | +3,9563847270 | instável |
 | $n_*$ | 2,442757744697504 | 18,7460888219 | 11,5047241273 | −0,1896509809 | estável |
 
-No campo aproximado toda condição inicial positiva tende ao único equilíbrio. No exato, $F_*<0$ abaixo do equilíbrio menor, $F_*>0$ entre eles e $F_*<0$ acima do maior. A condição exatamente no menor permanece nele na equação determinística; abaixo dele há chegada à borda em tempo finito; acima dele a solução tende ao maior, que só é alcançado no limite de tempo infinito. A prova global, sem depender de uma varredura, vem adiante.
+No campo aproximado, ao único equilíbrio tende toda condição inicial positiva. No exato, abaixo do equilíbrio menor vale $F_*<0$; entre eles, $F_*>0$; acima do maior, $F_*<0$. Exatamente no menor, permanece a condição na equação determinística; abaixo dele, em tempo finito chega-se à borda; acima dele, ao maior tende a solução, alcançado somente no limite de tempo infinito. Adiante vem a prova global, sem dependência de varredura.
 
 ### Tempo integrado, não apenas uma taxa local
 
@@ -177,7 +177,7 @@ $$
 T-\tau_0=\int_0^{x_0}\frac{L_*(s)}{s-L_*(s)}\,ds<\infty.
 $$
 
-Essa integral até zero é imprópria, mas convergente pela expansão de fronteira abaixo. Para a condição inicial deste exemplo, $x_{\rm inicial}=0,1$, o cálculo numérico independente dá $T-\tau_0\simeq0,07237702457675$ em unidades de $t_P$. Esse exemplo extrapola matematicamente o postulado e não é um tempo físico validado.
+Essa integral até zero é imprópria, mas convergente pela expansão de fronteira abaixo. Para a condição inicial deste exemplo, $x_{\rm inicial}=0,1$, o cálculo numérico independente dá $T-\tau_0\simeq0,07237702457675$ em unidades de $t_P$. Esse exemplo é uma extrapolação matemática do postulado, não um tempo físico validado.
 
 A escala **instantânea** inicial, diferente do tempo integrado, é
 
@@ -233,7 +233,7 @@ $$
 T-\tau\sim\frac{\pi x^2}{2b},\qquad x(\tau)\sim\sqrt{\frac{2b}{\pi}(T-\tau)}.
 $$
 
-Essa é chegada em tempo finito apenas como limite de soluções com $x>0$. Na expressão original de $N_{volume}$ ocorre $0/0$ em $x=0$, mas no limite $N_{volume}\sim4bx\to0$ e $N_{surface}=4\pi x^2\to0$. Pode-se **escolher** estender continuamente a taxa de volume com valor zero em $V=0$ e manter $V=0$ depois da chegada. Isso é uma regra adicional para a variável $V$, não substituição válida na fórmula original, não remove a singularidade de $F_*$ e não faz de $x=0$ equilíbrio do campo reduzido, que ali não está definido. Tampouco estabelece qualquer continuação física.
+Essa chegada em tempo finito ocorre somente como limite de soluções com $x>0$. Na expressão original de $N_{volume}$ ocorre $0/0$ em $x=0$, mas no limite $N_{volume}\sim4bx\to0$ e $N_{surface}=4\pi x^2\to0$. Pode-se **escolher** estender continuamente a taxa de volume com valor zero em $V=0$ e manter $V=0$ depois da chegada. Isso é uma regra adicional para a variável $V$, não substituição válida na fórmula original, não remove a singularidade de $F_*$ e não faz de $x=0$ equilíbrio do campo reduzido, que ali não está definido. Tampouco estabelece qualquer continuação física.
 
 Em contraste, $n_1=e+A+O(A^2)$, $\ln n_1=1+A/e+O(A^2)$ e
 
@@ -322,7 +322,7 @@ $$
 G(u)\sim e^u(u-1),\quad \Lambda(u)\sim\sqrt{\pi u}\,e^{-u/2}\to0\quad(u\to\infty).
 $$
 
-Logo o máximo único é global. A condição crítica $H(u_c)=0$ e as definições dão
+O máximo é, portanto, global e único. A condição crítica $H(u_c)=0$ e as definições dão
 
 $$
 \begin{aligned}
@@ -401,10 +401,10 @@ A quadratura no trecho de contração é $\Delta\tau=\int_{x_f}^{x_{\rm inicial}
 
 ### O que o teste não prova
 
-O limiar mostra que a contagem e o tipo de equilíbrios **mudam na família escolhida** ao variar o peso de volume. Ele não mede a sensibilidade a erros físicos conhecidos, não deriva a lei, não valida as contagens, não estabelece uma transição cosmológica e não prova colapso, remanescente, formação ou evolução de um horizonte real. A extrapolação a raios de ordem de $\ell_P$ é particularmente incerta. Para uma proposta física são necessárias definições operacionais de $n$ e dos graus de liberdade, tratamento da integralidade, identificação correta do horizonte, origem independente de $N_{volume}$, lei dinâmica e termo de trabalho, além de confronto com observações e domínio de validade.
+Ao variar o peso de volume, o teste mostra que a contagem e o tipo de equilíbrios **mudam na família escolhida**. Não mede, porém, a sensibilidade a erros físicos conhecidos; tampouco deriva a lei, valida as contagens, estabelece uma transição cosmológica ou prova colapso, remanescente, formação ou evolução de um horizonte real. Particularmente incerta é a extrapolação a raios da ordem de $\ell_P$. Para uma proposta física, são necessárias definições operacionais de $n$ e dos graus de liberdade, tratamento da integralidade, identificação correta do horizonte, origem independente de $N_{volume}$, lei dinâmica e termo de trabalho, além do confronto com observações e da definição do domínio de validade.
 
 ## Conferências e fontes
 
-Os documentos-base são *Análise em três partes, revisada v3* e *Cálculo em equações, revisado v3*. A nota analítica de dinâmica v4 foi incorporada e ampliada com o teste $\lambda$ e com a integração temporal acima. Muse conferiu os valores críticos e a quadratura numérica e criticou a redação proposta: apontou a distinção entre derivadas em $u$ e em $x$, a convexidade estrita, os limites nas duas pontas e a distinção entre extensão e equilíbrio na borda. A presente versão incorpora essas correções e deixa explícita a regra da cadeia. Os valores são arredondados; as igualdades exatas e as aproximações estão identificadas.
+Os documentos-base são *Análise em três partes, revisada v3* e *Cálculo em equações, revisado v3*. A nota analítica de dinâmica v4 foi incorporada e ampliada com o teste $\lambda$ e a integração temporal acima. Muse conferiu os valores críticos e a quadratura numérica e criticou a redação proposta: apontou a distinção entre derivadas em $u$ e em $x$, a convexidade estrita, os limites nas duas pontas e a distinção entre extensão e equilíbrio na borda. A presente versão incorpora essas correções e deixa explícita a regra da cadeia. Os valores estão arredondados; as igualdades exatas e as aproximações estão identificadas.
 
 Fontes das identidades especiais: [NIST DLMF, Stirling](https://dlmf.nist.gov/5.11), [produto de Euler](https://dlmf.nist.gov/5.8.E2) e [digama](https://dlmf.nist.gov/5.4.E14). Para as convenções de horizonte, [Jacobson, Introductory Lectures on Black Hole Thermodynamics](https://www.physics.umd.edu/grt/taj/776b/lectures.pdf) e [Myung, Thermodynamics of Schwarzschild-de Sitter black hole](https://arxiv.org/abs/0712.3315). Essas fontes fundamentam identidades e convenções, não validam o modelo dinâmico postulado.
