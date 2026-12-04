@@ -1,0 +1,68 @@
+# Arquivo histórico
+
+**Combinatorial Horizon-Entropy Correspondence**
+
+**Aetheria · registro de versões históricas**
+
+Este arquivo reúne as 22 versões em PDF fornecidas e uma reconstrução separada da primeira formulação, transcrita de uma imagem. A reconstrução inicial tem data original não estabelecida.
+
+As páginas de cada PDF fornecido foram preservadas em conteúdo, normalizadas para A4 e receberam paginação editorial discreta. As capas identificam a versão exata e a condição de documento histórico; as equações não foram reconstruídas nem corrigidas. A página de conteúdo da reconstrução inicial contém somente as fórmulas, na ordem da imagem.
+
+> **Como ler a ordem:** a reconstrução inicial aparece primeiro. Os documentos sem número declarado vêm em seguida, ordenados apenas pelo carimbo de geração dos PDFs de origem, como conveniência de arquivo, não como data confirmada de revisão. As revisões numeradas seguem a sequência v2, v3, v4 e v5. “PDF de origem #” aponta a posição na lista de 22 arquivos recebidos, não é um número de versão.
+
+## Primeira formulação
+
+| Registro | PDF |
+|---|---|
+| Primeira formulação, reconstrução histórica a partir da imagem; data original não estabelecida | [PDF](primeira-formulacao-reconstrucao-historica.pdf) |
+
+## Sem número de revisão declarado
+
+| Versão exata identificada | PDF de origem # | PDF |
+|---|---:|---|
+| Equações fundamentais - sem número de revisão declarado | 07 | [PDF](equacoes-fundamentais-sem-revisao-declarada.pdf) |
+| Cálculo sintético - sem número de revisão declarado | 22 | [PDF](calculo-sintetico-sem-revisao-declarada.pdf) |
+| Cálculo completo - sem número de revisão declarado | 21 | [PDF](calculo-completo-sem-revisao-declarada.pdf) |
+| Modelo matemático - sem número de revisão declarado | 10 | [PDF](modelo-matematico-sem-revisao-declarada.pdf) |
+| Formalização matemática - sem número de revisão declarado | 09 | [PDF](formalizacao-matematica-sem-revisao-declarada.pdf) |
+| Modelo corrigido - sem número de revisão declarado | 16 | [PDF](modelo-corrigido-sem-revisao-declarada.pdf) |
+| Cálculos corrigidos - sem número de revisão declarado | 19 | [PDF](calculos-corrigidos-sem-revisao-declarada.pdf) |
+| Cálculos e explicações - sem número de revisão declarado | 20 | [PDF](calculos-e-explicacoes-sem-revisao-declarada.pdf) |
+| Cálculos puros e explicações - sem número de revisão declarado | 15 | [PDF](calculos-puros-e-explicacoes-sem-revisao-declarada.pdf) |
+| Análise em três partes - atualização sem número de revisão declarado | 17 | [PDF](analise-em-tres-partes-atualizada-sem-revisao-declarada.pdf) |
+| Cálculo apenas em equações - atualização sem número de revisão declarado | 18 | [PDF](calculo-apenas-equacoes-atualizado-sem-revisao-declarada.pdf) |
+
+## Revisão v2
+
+| Versão exata identificada | PDF de origem # | PDF |
+|---|---:|---|
+| Análise em três partes - revisão matemática v2 | 01 | [PDF](analise-em-tres-partes-revisao-v2.pdf) |
+| Cálculo em equações - revisão v2 | 11 | [PDF](calculo-em-equacoes-revisao-v2.pdf) |
+
+## Revisão v3
+
+| Versão exata identificada | PDF de origem # | PDF |
+|---|---:|---|
+| Cálculo em equações - revisão v3 | 04 | [PDF](calculo-em-equacoes-revisao-v3.pdf) |
+
+## Revisão v4
+
+| Versão exata identificada | PDF de origem # | PDF |
+|---|---:|---|
+| Análise em três partes - revisão v4 | 02 | [PDF](analise-em-tres-partes-revisao-v4-fonte-02.pdf) |
+| Cálculo em equações - revisão v4 | 05 | [PDF](calculo-em-equacoes-revisao-v4-fonte-05.pdf) |
+| Cálculo em equações - revisão v4 | 12 | [PDF](calculo-em-equacoes-revisao-v4-fonte-12.pdf) |
+| Análise em três partes - revisão v4 | 13 | [PDF](analise-em-tres-partes-revisao-v4-fonte-13.pdf) |
+| Cálculos e equações - revisão v4 | 08 | [PDF](calculos-e-equacoes-revisao-v4-fonte-08.pdf) |
+| Relatório analítico - revisão v4 | 14 | [PDF](relatorio-analitico-revisao-v4-fonte-14.pdf) |
+
+## Revisão v5
+
+| Versão exata identificada | PDF de origem # | PDF |
+|---|---:|---|
+| Análise em três partes - revisão v5 | 03 | [PDF](analise-em-tres-partes-revisao-v5.pdf) |
+| Cálculo em equações - revisão v5 | 06 | [PDF](calculo-em-equacoes-revisao-v5.pdf) |
+
+## Ressalvas científicas vigentes
+
+Os documentos deste arquivo são históricos e não substituem a série atual. Para a interpretação vigente, consulte os [limites de interpretação no README principal](../../README.md#limites-de-interpretação). Em síntese: a correspondência é uma parametrização matemática, não uma derivação de microestados nem uma teoria cosmológica comprovada; uma taxa superluminal do raio do horizonte é geométrica, não automaticamente uma velocidade local; 275,3 tP é uma escala instantânea, distinta da integração estimada em cerca de 1,86×10⁴ tP, incompatível com a evolução cosmológica observada se tomada fisicamente; c⁴R/(2G) pode corresponder à energia de Misner–Sharp em contextos FRW apropriados, desde que os termos termodinâmicos sejam consistentes; uma queda de Sfat é uma tensão, não uma violação demonstrada da segunda lei generalizada sem balanço total de entropia; e o teste de λ examina a lei matemática assumida, não incerteza física nem cosmologia real.

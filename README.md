@@ -15,6 +15,10 @@ Os documentos comparam três inversões da relação de área, incluindo a calib
 | Nota sobre dinâmica, fronteira e equilíbrios | [Markdown](notes/dynamics-boundary-equilibria.md) | — |
 | Checagens numéricas selecionadas | [Script Python](src/equilibrium_checks.py) | — |
 
+## Arquivo histórico
+
+O [índice do arquivo histórico](docs/history/README.md) reúne as 22 versões enviadas, ordenadas pelas revisões declaradas de v2 a v5, e a [reconstrução separada da primeira formulação](docs/history/primeira-formulacao-reconstrucao-historica.pdf), cuja data original não foi estabelecida. As edições históricas preservam o conteúdo matemático das fontes e não substituem os documentos atuais.
+
 Os documentos principais foram revisados em 3 de dezembro de 2026. O texto técnico está em português. O script reproduz alguns valores numéricos, não substitui as demonstrações analíticas e não valida uma interpretação física.
 
 ## Limites de interpretação
