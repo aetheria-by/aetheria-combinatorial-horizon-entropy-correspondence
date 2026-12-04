@@ -8,15 +8,37 @@ Este arquivo reúne as 22 versões em PDF fornecidas e uma reconstrução separa
 
 As páginas de cada PDF fornecido foram preservadas em conteúdo, normalizadas para A4 e receberam paginação editorial discreta. As capas identificam a versão exata e a condição de documento histórico; as equações não foram reconstruídas nem corrigidas. A página de conteúdo da reconstrução inicial contém somente as fórmulas, na ordem da imagem.
 
-> **Como ler a ordem:** a reconstrução inicial aparece primeiro. Os documentos sem número declarado vêm em seguida, ordenados apenas pelo carimbo de geração dos PDFs de origem, como conveniência de arquivo, não como data confirmada de revisão. As revisões numeradas seguem a sequência v2, v3, v4 e v5. “PDF de origem #” aponta a posição na lista de 22 arquivos recebidos, não é um número de versão.
+> **Como ler a ordem:** as revisões numeradas aparecem da mais recente para a mais antiga: v5, v4, v3 e v2. Os documentos sem número declarado ficam em bloco separado; a ordem entre eles não é confirmada e não deve ser lida como cronologia. A reconstrução da primeira formulação fica ao final. “PDF de origem #” aponta a posição na lista de 22 arquivos recebidos, não é um número de versão.
 
-## Primeira formulação
+## Revisão v5
+| Versão exata identificada | PDF de origem # | PDF |
+|---|---:|---|
+| Análise em três partes - revisão v5 | 03 | [PDF](analise-em-tres-partes-revisao-v5.pdf) |
+| Cálculo em equações - revisão v5 | 06 | [PDF](calculo-em-equacoes-revisao-v5.pdf) |
 
-| Registro | PDF |
-|---|---|
-| Primeira formulação, reconstrução histórica a partir da imagem; data original não estabelecida | [PDF](primeira-formulacao-reconstrucao-historica.pdf) |
+## Revisão v4
+| Versão exata identificada | PDF de origem # | PDF |
+|---|---:|---|
+| Análise em três partes - revisão v4 | 02 | [PDF](analise-em-tres-partes-revisao-v4-fonte-02.pdf) |
+| Cálculo em equações - revisão v4 | 05 | [PDF](calculo-em-equacoes-revisao-v4-fonte-05.pdf) |
+| Cálculo em equações - revisão v4 | 12 | [PDF](calculo-em-equacoes-revisao-v4-fonte-12.pdf) |
+| Análise em três partes - revisão v4 | 13 | [PDF](analise-em-tres-partes-revisao-v4-fonte-13.pdf) |
+| Cálculos e equações - revisão v4 | 08 | [PDF](calculos-e-equacoes-revisao-v4-fonte-08.pdf) |
+| Relatório analítico - revisão v4 | 14 | [PDF](relatorio-analitico-revisao-v4-fonte-14.pdf) |
+
+## Revisão v3
+| Versão exata identificada | PDF de origem # | PDF |
+|---|---:|---|
+| Cálculo em equações - revisão v3 | 04 | [PDF](calculo-em-equacoes-revisao-v3.pdf) |
+
+## Revisão v2
+| Versão exata identificada | PDF de origem # | PDF |
+|---|---:|---|
+| Análise em três partes - revisão matemática v2 | 01 | [PDF](analise-em-tres-partes-revisao-v2.pdf) |
+| Cálculo em equações - revisão v2 | 11 | [PDF](calculo-em-equacoes-revisao-v2.pdf) |
 
 ## Sem número de revisão declarado
+> **Ordem não confirmada:** não há cronologia comprovada entre estes PDFs. A sequência da tabela não indica ordem temporal nem atribui datas ou números de revisão.
 
 | Versão exata identificada | PDF de origem # | PDF |
 |---|---:|---|
@@ -32,37 +54,10 @@ As páginas de cada PDF fornecido foram preservadas em conteúdo, normalizadas p
 | Análise em três partes - atualização sem número de revisão declarado | 17 | [PDF](analise-em-tres-partes-atualizada-sem-revisao-declarada.pdf) |
 | Cálculo apenas em equações - atualização sem número de revisão declarado | 18 | [PDF](calculo-apenas-equacoes-atualizado-sem-revisao-declarada.pdf) |
 
-## Revisão v2
-
-| Versão exata identificada | PDF de origem # | PDF |
-|---|---:|---|
-| Análise em três partes - revisão matemática v2 | 01 | [PDF](analise-em-tres-partes-revisao-v2.pdf) |
-| Cálculo em equações - revisão v2 | 11 | [PDF](calculo-em-equacoes-revisao-v2.pdf) |
-
-## Revisão v3
-
-| Versão exata identificada | PDF de origem # | PDF |
-|---|---:|---|
-| Cálculo em equações - revisão v3 | 04 | [PDF](calculo-em-equacoes-revisao-v3.pdf) |
-
-## Revisão v4
-
-| Versão exata identificada | PDF de origem # | PDF |
-|---|---:|---|
-| Análise em três partes - revisão v4 | 02 | [PDF](analise-em-tres-partes-revisao-v4-fonte-02.pdf) |
-| Cálculo em equações - revisão v4 | 05 | [PDF](calculo-em-equacoes-revisao-v4-fonte-05.pdf) |
-| Cálculo em equações - revisão v4 | 12 | [PDF](calculo-em-equacoes-revisao-v4-fonte-12.pdf) |
-| Análise em três partes - revisão v4 | 13 | [PDF](analise-em-tres-partes-revisao-v4-fonte-13.pdf) |
-| Cálculos e equações - revisão v4 | 08 | [PDF](calculos-e-equacoes-revisao-v4-fonte-08.pdf) |
-| Relatório analítico - revisão v4 | 14 | [PDF](relatorio-analitico-revisao-v4-fonte-14.pdf) |
-
-## Revisão v5
-
-| Versão exata identificada | PDF de origem # | PDF |
-|---|---:|---|
-| Análise em três partes - revisão v5 | 03 | [PDF](analise-em-tres-partes-revisao-v5.pdf) |
-| Cálculo em equações - revisão v5 | 06 | [PDF](calculo-em-equacoes-revisao-v5.pdf) |
+## Primeira formulação
+| Registro | PDF |
+|---|---|
+| Primeira formulação, reconstrução histórica a partir da imagem; data original não estabelecida | [PDF](primeira-formulacao-reconstrucao-historica.pdf) |
 
 ## Ressalvas científicas vigentes
-
 Os documentos deste arquivo são históricos e não substituem a série atual. Para a interpretação vigente, consulte os [limites de interpretação no README principal](../../README.md#limites-de-interpretação). Em síntese: a correspondência é uma parametrização matemática, não uma derivação de microestados nem uma teoria cosmológica comprovada; uma taxa superluminal do raio do horizonte é geométrica, não automaticamente uma velocidade local; 275,3 tP é uma escala instantânea, distinta da integração estimada em cerca de 1,86×10⁴ tP, incompatível com a evolução cosmológica observada se tomada fisicamente; c⁴R/(2G) pode corresponder à energia de Misner–Sharp em contextos FRW apropriados, desde que os termos termodinâmicos sejam consistentes; uma queda de Sfat é uma tensão, não uma violação demonstrada da segunda lei generalizada sem balanço total de entropia; e o teste de λ examina a lei matemática assumida, não incerteza física nem cosmologia real.
