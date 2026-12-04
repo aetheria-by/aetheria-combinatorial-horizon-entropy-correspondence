@@ -8,13 +8,7 @@ Este arquivo reúne as 22 versões em PDF fornecidas e uma reconstrução separa
 
 As páginas de cada PDF fornecido foram preservadas em conteúdo, normalizadas para A4 e receberam paginação editorial discreta. As capas identificam a versão exata e a condição de documento histórico; as equações não foram reconstruídas nem corrigidas. A página de conteúdo da reconstrução inicial contém somente as fórmulas, na ordem da imagem.
 
-> **Como ler a ordem:** as revisões numeradas aparecem da mais recente para a mais antiga: v5, v4, v3 e v2. Os documentos sem número declarado ficam em bloco separado; a ordem entre eles não é confirmada e não deve ser lida como cronologia. A reconstrução da primeira formulação fica ao final. “PDF de origem #” aponta a posição na lista de 22 arquivos recebidos, não é um número de versão.
-
-## Revisão v5
-| Versão exata identificada | PDF de origem # | PDF |
-|---|---:|---|
-| Análise em três partes - revisão v5 | 03 | [PDF](analise-em-tres-partes-revisao-v5.pdf) |
-| Cálculo em equações - revisão v5 | 06 | [PDF](calculo-em-equacoes-revisao-v5.pdf) |
+> **Como ler a ordem:** os registros seguem a data confirmada de publicação ou atualização, não a numeração da revisão. A v4 é a versão principal vigente, atualizada em 3 de dezembro de 2026, e por isso aparece antes dos PDFs v5, datados de 25 de novembro de 2026; o número maior de v5 não significa que esses PDFs sejam mais recentes. Em seguida vêm v3 e v2. Os documentos sem número de revisão declarada ficam em bloco separado, pois não há cronologia comprovada entre eles. A reconstrução da primeira formulação fica ao final. “PDF de origem #” aponta a posição na lista de 22 arquivos recebidos, não é um número de versão.
 
 ## Revisão v4
 | Versão exata identificada | PDF de origem # | PDF |
@@ -25,6 +19,12 @@ As páginas de cada PDF fornecido foram preservadas em conteúdo, normalizadas p
 | Análise em três partes - revisão v4 | 13 | [PDF](analise-em-tres-partes-revisao-v4-fonte-13.pdf) |
 | Cálculos e equações - revisão v4 | 08 | [PDF](calculos-e-equacoes-revisao-v4-fonte-08.pdf) |
 | Relatório analítico - revisão v4 | 14 | [PDF](relatorio-analitico-revisao-v4-fonte-14.pdf) |
+
+## Revisão v5
+| Versão exata identificada | PDF de origem # | PDF |
+|---|---:|---|
+| Análise em três partes - revisão v5 | 03 | [PDF](analise-em-tres-partes-revisao-v5.pdf) |
+| Cálculo em equações - revisão v5 | 06 | [PDF](calculo-em-equacoes-revisao-v5.pdf) |
 
 ## Revisão v3
 | Versão exata identificada | PDF de origem # | PDF |
