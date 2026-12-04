@@ -59,7 +59,6 @@ $$
 \frac{d(S_{fat}/k_B)}{dA}=\frac{\psi(n_1+1)}{\ln n_1}
 =1+\frac{1}{2n_1\ln n_1}-\frac{1}{12n_1^2\ln n_1}+\cdots.
 $$
-
 No mesmo ramo, $\ln\Gamma(n_1+1)-A=\tfrac12\ln(2\pi n_1)+1/(12n_1)+\cdots$ não é zero. O antigo valor $0,99636761$ misturava o coeficiente $W/(1+W)$ do ramo $n_0$ com $W_0(A/e)$ do ramo $n_1$; não é o coeficiente derivado de $n_1$.
 
 **Igualdade exata.** Escolhemos $n_*(A)>1$ como a única solução de
@@ -68,7 +67,7 @@ $$
 \ln\Gamma(n_*+1)=A,\qquad A>0.
 $$
 
-Única é a solução: para $n\ge1$, cresce estritamente $\ln\Gamma(n+1)$, pois $\psi(n+1)\ge\psi(2)=1-\gamma>0$. Já para $0<n<1$, negativo é seu logaritmo, pela estrita convexidade de $\ln\Gamma$ entre $\Gamma(1)=\Gamma(2)=1$. Quando $A\downarrow0$, o ramo exato satisfaz $n_*\to1$. Sua derivada satisfaz $dn_*/dA=1/\psi(n_*+1)$; por construção, $d(S_{fat}/k_B)/dA=1$.
+Única é a solução: para $n\geq1$, cresce estritamente $\ln\Gamma(n+1)$, pois $\psi(n+1)\geq\psi(2)=1-\gamma>0$. Já para $0<n<1$, negativo é seu logaritmo, pela estrita convexidade de $\ln\Gamma$ entre $\Gamma(1)=\Gamma(2)=1$. Quando $A\downarrow0$, o ramo exato satisfaz $n_*\to1$. Sua derivada satisfaz $dn_*/dA=1/\psi(n_*+1)$; por construção, $d(S_{fat}/k_B)/dA=1$.
 
 Em $A$ enorme, uma correção de primeira ordem ao redor de $n_1$ é
 
@@ -122,8 +121,8 @@ Essa pressão é formal e depende da energia, da temperatura, do volume e da con
 As expressões postuladas nos documentos-base são
 
 $$
-N_{surface}=\frac{4\pi R_H^2}{\ell_P^2}=4\pi x^2,\quad
-N_{volume}=\frac{3V_H}{\ell_P^3\ln n}=\frac{4\pi x^3}{\ln n},\quad x=\frac{R_H}{\ell_P}.
+N_{surface}=\frac{4\pi R_H^2}{\ell_P^2}=4\pi x^2,\qquad
+N_{volume}=\frac{3V_H}{\ell_P^3\ln n}=\frac{4\pi x^3}{\ln n},\qquad x=\frac{R_H}{\ell_P}.
 $$
 
 Consequentemente, $N_{volume}/N_{surface}=x/\ln n$. Para $n=n_1$ e $A=10^{122}$,
@@ -161,9 +160,9 @@ Defina $L_1(x)=1+W_0(\pi x^2/e)$ e $L_*(x)=\ln n_*(\pi x^2)$. Os campos são $F_
 
 | Ramo | $x_{eq}$ | $A=\pi x_{eq}^2$ | $n$ | $F'(x_{eq})$ | Classificação |
 |---|---:|---:|---:|---:|---|
-| $n_1$ | 2,583362879643837 | 20,9662472251 | 13,2415932536 | −0,2034155869 | estável |
+| $n_1$ | 2,583362879643837 | 20,9662472251 | 13,2415932536 | -0,2034155869 | estável |
 | $n_*$ | 0,165787751073324 | 0,0863484912 | 1,1803225529 | +3,9563847270 | instável |
-| $n_*$ | 2,442757744697504 | 18,7460888219 | 11,5047241273 | −0,1896509809 | estável |
+| $n_*$ | 2,442757744697504 | 18,7460888219 | 11,5047241273 | -0,1896509809 | estável |
 
 No campo aproximado, ao único equilíbrio tende toda condição inicial positiva. No exato, abaixo do equilíbrio menor vale $F_*<0$, entre eles $F_*>0$ e acima do maior $F_*<0$. A condição exatamente no equilíbrio menor permanece nele segundo a equação determinística; abaixo dele, a solução chega à borda em tempo finito; acima, tende ao maior, alcançado somente no limite de tempo infinito. Adiante vem a prova global, sem depender de varredura.
 
@@ -181,7 +180,7 @@ $$
 \Delta\tau=\int_{x_f}^{x_0}\frac{L(s)}{s-L(s)}\,ds.
 $$
 
-Com $L=L_1$ ou $L=L_*$, obtêm-se, respectivamente, as integrais exatas da dinâmica aproximada ou da exata. No ramo exato, $L_*$ é definido implicitamente pela gama; não se deve substituí-lo por $L_1$ sem assinalar a aproximação. Finita é a integral até qualquer $x_f$ acima do equilíbrio estável; quando $x_f\downarrow x_s$, diverge logaritmicamente, pois $F(x)\sim F'(x_s)(x-x_s)$. Portanto, o tempo até o próprio equilíbrio é infinito; assintoticamente, a distância diminui como $C e^{F'(x_s)\tau}$.
+Com $L=L_1$ ou $L=L_*$, obtêm-se, respectivamente, as integrais exatas da dinâmica aproximada ou da exata. No ramo exato, $L_*$ é definido implicitamente pela gama; não se deve substituí-lo por $L_1$ sem assinalar a aproximação. Finita é a integral até qualquer $x_f$ acima do equilíbrio estável; quando $x_f\downarrow x_s$, diverge logaritmicamente, pois $F(x)\sim F'(x_s)(x-x_s)$. Portanto, o tempo até o próprio equilíbrio é infinito; assintoticamente, a distância diminui como $Ce^{F'(x_s)\tau}$.
 
 Na região inferior do ramo exato, para $0<x_0<x_u$,
 
@@ -211,7 +210,7 @@ $$
 Sem converter igualdade em aproximação, decompõe-se a integral exata em
 
 $$
-\Delta\tau=J(u_0)-J(u_f)+\int_{x_f}^{x_0}\frac{L_1(s)^2}{s[s-L_1(s)]}\,ds.
+\Delta\tau=J(u_0)-J(u_f)+\int_{x_f}^{x_0}\frac{L_1(s)^2}{s-L_1(s)}\,ds.
 $$
 
 Se $L_1(s)/s\le\varepsilon<1$ em todo o intervalo, a última parcela é positiva e limitada superiormente por $\frac{\varepsilon}{1-\varepsilon}[J(u_0)-J(u_f)]$. Como $d(L_1/x)/dx<0$ para $x>0$, pode-se tomar $\varepsilon=L_1(x_f)/x_f$.
@@ -226,7 +225,7 @@ Aqui, $\varepsilon\simeq4,344814845\times10^{-9}$, e a correção é inferior a 
 
 ## Fronteira $x\to0^+$
 
-Sejam $b=1-\gamma=0,422784335098467\ldots$ e $a=\zeta(2)-1$. Usando $\psi(2)=b$ e $\psi'(2)=a$, a partir dos [valores da digama](https://dlmf.nist.gov/5.4.E14) e suas relações de recorrência, $\ln\Gamma(2+\delta)=b\delta+\tfrac12a\delta^2+O(\delta^3)$. Invertendo,
+Sejam $b=1-\gamma=0,422784335098467\ldots$ e $a=\zeta(2)-1$. Usando $\psi(2)=b$ e $\psi'(2)=a$, a partir dos [valores da digama](https://dlmf.nist.gov/5.4.E14) e suas relações de recorrência, $\ln\Gamma(2+\delta)=b\delta+\frac a2\delta^2+O(\delta^3)$. Invertendo,
 
 $$
 n_*=1+\frac{A}{b}-\frac{a}{2b^3}A^2+O(A^3),\qquad
@@ -246,7 +245,6 @@ T-\tau\sim\frac{\pi x^2}{2b},\qquad x(\tau)\sim\sqrt{\frac{2b}{\pi}(T-\tau)}.
 $$
 
 A chegada em tempo finito ocorre apenas como limite de soluções com $x>0$. Em $x=0$, $0/0$ ocorre na expressão original de $N_{volume}$; no limite, porém, $N_{volume}\sim4bx\to0$ e $N_{surface}=4\pi x^2\to0$. **Escolher** estender continuamente a taxa de volume, atribuindo-lhe valor zero em $V=0$ e mantendo $V=0$ após a chegada, é possível. Isso é uma regra adicional para a variável $V$: não é uma substituição válida na fórmula original, não remove a singularidade de $F_*$ nem faz de $x=0$ um equilíbrio do campo reduzido, que ali não está definido. Tampouco estabelece qualquer continuação física.
-
 Em contraste, $n_1=e+A+O(A^2)$, $\ln n_1=1+A/e+O(A^2)$ e
 
 $$
@@ -262,7 +260,7 @@ A extensão escolhida $F_1(0)=1$ aponta para fora; ela também não segue direta
 Para $F_1=0$, $x=\ln n_1$ e $n_1=e^x$. A equação $n_1(\ln n_1-1)=\pi x^2$ torna-se
 
 $$
-(x-1)e^x=\pi x^2,\quad x>1,\qquad h(x)=\frac{(x-1)e^x}{\pi x^2}.
+(x-1)e^x=\pi x^2,\qquad x>1,\qquad h(x)=\frac{(x-1)e^x}{\pi x^2}.
 $$
 
 Para $x>1$,
@@ -278,8 +276,8 @@ Como $h(1^+)=0$ e $h(\infty)=\infty$, há exatamente uma raiz. Antes dela, $+$ �
 Apenas o peso da contagem de volume modifica o teste na lei postulada:
 
 $$
-\frac{dV}{dt}=c\ell_P^2(N_{surface}-\lambda N_{volume}),\quad
-\frac{dx}{d\tau}=F_\lambda(x)=1-\lambda\frac{x}{\ln n_*},\quad
+\frac{dV}{dt}=c\ell_P^2(N_{surface}-\lambda N_{volume}),\qquad
+\frac{dx}{d\tau}=F_\lambda(x)=1-\lambda\frac{x}{\ln n_*},\qquad
 \ln\Gamma(n_*+1)=\pi x^2,\quad\lambda>0,\;x>0.
 $$
 
@@ -290,28 +288,27 @@ Aqui, $V=V_H=4\pi\ell_P^3x^3/3\propto x^3$. A lei original recupera-se com $\lam
 Sejam
 
 $$
-u=\ln n_*>0,\quad G(u)=\ln\Gamma(1+e^u),\quad
-x(u)=\sqrt{\frac{G(u)}{\pi}},\quad
+u=\ln n_*>0,\qquad G(u)=\ln\Gamma(1+e^u),\qquad
+x(u)=\sqrt{\frac{G(u)}{\pi}},\qquad
 \Lambda(u)=\frac{u}{x(u)}=\frac{\sqrt\pi\,u}{\sqrt{G(u)}}.
 $$
 
-Para $u\ge0$, $G\'(u)=e^u\psi(1+e^u)>0$ e $G(0)=0$; portanto, $G(u)>0$ para $u>0$, e de zero a infinito cresce estritamente $x(u)$. No domínio positivo vale a equivalência entre equilíbrio positivo e $\lambda=\Lambda(u)$. Em $u=0$, $0/0$ é a expressão original de $\Lambda$, embora seu limite seja $0$; por continuidade definimos $\Lambda(0)=0$. Extensão da função auxiliar é essa definição: em equilíbrio da dinâmica, $x=0$ não se transforma.
+Para $u\geq0$, $G'(u)=e^u\psi(1+e^u)>0$ e $G(0)=0$; portanto, $G(u)>0$ para $u>0$, e de zero a infinito cresce estritamente $x(u)$. No domínio positivo vale a equivalência entre equilíbrio positivo e $\lambda=\Lambda(u)$. Em $u=0$, $0/0$ é a expressão original de $\Lambda$, embora seu limite seja $0$; por continuidade definimos $\Lambda(0)=0$. Extensão da função auxiliar é essa definição: em equilíbrio da dinâmica, $x=0$ não se transforma.
 
 ### Prova de $G'''(u)>0$ no domínio necessário
 
-Para $z=e^u\ge1$, o [produto de Euler para a gama](https://dlmf.nist.gov/5.8.E2), diferenciado, fornece
+Para $z=e^u\geq1$, o [produto de Euler para a gama](https://dlmf.nist.gov/5.8.E2), diferenciado, fornece
 
 $$
 G'''(u)=z\left[-\gamma+\sum_{k=1}^{\infty}\left(\frac1k-\frac{k(k-z)}{(k+z)^3}\right)\right].
 $$
 
-Combinadas devem permanecer as parcelas entre parênteses: separadas, divergem as duas séries. Em compactos de $u\ge0$, uniformemente $O(k^{-2})$ são os termos combinados e suas derivadas necessárias; justifica-se assim a diferenciação termo a termo. Positiva é cada parcela combinada: para $k<z$, negativa é a segunda fração; para $k\ge z$, $(k+z)^3>k^2(k-z)$. Para $z\ge1$, pelo menos 1 vale a parcela $k=1$. Logo
+Combinadas devem permanecer as parcelas entre parênteses: separadas, divergem as duas séries. Em compactos de $u\geq0$, uniformemente $O(k^{-2})$ são os termos combinados e suas derivadas necessárias; justifica-se assim a diferenciação termo a termo. Positiva é cada parcela combinada: para $k<z$, negativa é a segunda fração; para $k\geq z$, $(k+z)^3>k^2(k-z)$. Para $z\geq1$, pelo menos 1 vale a parcela $k=1$. Logo
 
 $$
-G'''(u)\ge(1-\gamma)e^u=b e^u>0,\qquad u\ge0.
+G'''(u)\geq(1-\gamma)e^u=b e^u>0,\qquad u\geq0.
 $$
-
-Somente no domínio necessário se demonstra a cota; para todo $u$ real, não.
+A cota se demonstra somente no domínio necessário; para todo $u$ real, não.
 
 ### Convexidade estrita, limites e máximo único
 
@@ -319,10 +316,10 @@ Defina $H(u)=uG'(u)-2G(u)$. Por diferenciação,
 
 $$
 H(0)=0,\quad H'(0)=-b<0,\quad H''(u)=uG'''(u)>0\;(u>0),\quad H''(0)=0,\quad
-\Lambda'(u)=-\frac{\sqrt\pi H(u)}{2G(u)^{3/2}}.
+\Lambda'(u)=-\frac{\sqrt{\pi}H(u)}{2G(u)^{3/2}}.
 $$
 
-Estritamente convexa em $u>0$ é, portanto, $H$; inicialmente negativa, pois $H'(0)=-b<0$. Uma função estritamente convexa não pode ter três zeros distintos: no zero intermediário, a desigualdade estrita em relação à corda que une os zeros extremos seria incompatível com o valor zero. Como $H(0)=0$, no máximo um zero positivo há. Pela expansão de Stirling, $G(u)=e^u(u-1)+O(u)$, $G'(u)\sim ue^u$ e $H(u)\sim u^2e^u\to+\infty$. Logo, negativa está $H$ logo à direita da origem, positiva para $u$ suficientemente grande; por continuidade, ao menos um zero positivo existe. Conclui-se, portanto, que há um único zero positivo, $u_c$. Como $\Lambda'(u)=-\sqrt{\pi}H/(2G^{3/2})$, até $u_c$ cresce estritamente $\Lambda$ e, depois, decresce.
+Estritamente convexa em $u>0$ é, portanto, $H$; inicialmente negativa, pois $H'(0)=-b<0$. Uma função estritamente convexa não pode ter três zeros distintos: no zero intermediário, a desigualdade estrita em relação à corda que une os zeros extremos seria incompatível com valor zero. Como $H(0)=0$, no máximo um zero positivo há. Pela expansão de Stirling, $G(u)=e^u(u-1)+O(u)$, $G'(u)\sim ue^u$ e $H(u)\sim u^2e^u\to+\infty$. Logo, negativa está $H$ logo à direita da origem, positiva para $u$ suficientemente grande; por continuidade, ao menos um zero positivo existe. Conclui-se, portanto, que há um único zero positivo, $u_c$. Como $\Lambda'(u)=-\sqrt{\pi}H/(2G^{3/2})$, até $u_c$ cresce estritamente $\Lambda$ e, depois, decresce.
 
 As duas extremidades não são omitidas:
 
@@ -361,17 +358,17 @@ Diferente é o valor da segunda derivada em $u$ de $F_{\lambda_c}(x(u))$: $\Lamb
 De $F_\lambda=1-\lambda/\Lambda(u)$ e do crescimento de $x(u)$, seguem:
 
 | Parâmetro | Equilíbrios positivos | Sinal e evolução |
-|---|---|---|
+|---|---:|---|
 | $0<\lambda<\lambda_c$ | dois, $x_-<x_+$ | $F<0$ abaixo de $x_-$, $F>0$ entre eles, $F<0$ acima de $x_+$; $x_-$ instável, $x_+$ estável |
 | $\lambda=\lambda_c$ | um, $x_c$ | $F<0$ dos dois lados; semiestável, atrai pela direita e repele pela esquerda |
 | $\lambda>\lambda_c$ | nenhum | $F<0$ em todo $x>0$; todas as trajetórias positivas chegam à borda em tempo finito |
 
 Nos pontos simples, $F_\lambda'(x_i)=\mathcal{L}'(x_i)/\lambda$: positiva na raiz menor, negativa na maior. Se a condição inicial for exatamente uma raiz positiva, nela permanece a solução. Em tempo finito ocorre a chegada à borda: para $0<\lambda<\lambda_c$, quando $0<x_{\rm inicial}<x_-$; para $\lambda=\lambda_c$, quando $0<x_{\rm inicial}<x_c$; e para $\lambda>\lambda_c$, para qualquer $x_{\rm inicial}>0$ finito. Nos dois casos abaixo do limiar, se a condição inicial estiver entre as raízes instável e estável, a solução cresce até $x_+$; se estiver acima da raiz estável, decresce em direção a $x_+$. No limiar, a solução iniciada em $x_c$ permanece parada, e as iniciadas acima tendem a $x_c$ em tempo infinito. O caso de referência, $\lambda=1<\lambda_c$, apresenta exatamente as duas raízes da tabela anterior.
 
-Para verificar as inclinações, em um equilíbrio com $u=\ln n_*$,
+Para verificar as inclinações, em um equilíbrio com $u=\ln n_*$
 
 $$
-F_\lambda'(x)= -\frac1x+\frac{2\pi x}{u e^u\psi(1+e^u)}.
+F_\lambda'(x)= -\frac1x+\frac{2}{\pi x}{u e^u\psi(1+e^u)}.
 $$
 
 Em $\lambda=1$, $u=x$, e isso se reduz a $2\pi/[e^x\psi(1+e^x)]-1/x$. Para $\lambda=0,5$, as raízes são $x_-\simeq0,0703415202$ e $x_+\simeq8,4584518276$; para $\lambda=1,4$, $x_-\simeq0,3434213206$ e $x_+\simeq0,9390632675$. Os exemplos conferem a classificação, mas não substituem a prova global.
@@ -384,7 +381,7 @@ $$
 
 com coeficiente $\sqrt{2/|\mathcal{L}_{xx}(x_c)|}\simeq0,9332008889$. A coalescência é, portanto, do tipo sela-nó na família matemática.
 
-### Fronteira e tempo com $\lambda>0$
+### Fronteira e tempo com $\lambda=0$
 
 Como $V=V_H=4\pi\ell_P^3x^3/3$, a fronteira $V=0$ corresponde a $x=0$. A expansão correta para a família é
 
