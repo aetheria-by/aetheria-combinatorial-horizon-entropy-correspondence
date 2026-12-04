@@ -181,6 +181,8 @@ A escala **instantânea** inicial, diferente do tempo integrado, é
 
 $$
 \tau_{inst}=\frac{x_0}{|F(x_0)|}=\frac{x_0L(x_0)}{x_0-L(x_0)}\simeq L(x_0),
+$$
+
 quando $x_0\gg L(x_0)$. Para $A_0=10^{122}$ e $n_1$, $x_0=5,64189583548\times10^{60}$ e $\tau_{inst}\simeq275,3011547376$, isto é, $t_{inst}\simeq275,3011547376\,t_P$. Não é o tempo de contração total nem o de equilíbrio.
 
 ### Integração assintótica controlada em raios grandes
