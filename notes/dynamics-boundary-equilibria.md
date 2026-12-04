@@ -17,9 +17,9 @@ Os cálculos abaixo usam 70 dígitos internos e são arredondados. $F'$ é a der
 
 | Lei | Equilíbrio $x$ | $A=\pi x^2$ | $n$ | $F'(x)$ | Estabilidade |
 |---|---:|---:|---:|---:|---|
-| Aproximada $n_1$ | 2,583362879643837 | 20,9662472251 | 13,2415932536 | −0,2034155869 | Estável |
+| Aproximada $n_1$ | 2,583362879643837 | 20,9662472251 | 13,2415932536 | -0,2034155869 | Estável |
 | Exata $n_*$ | 0,165787751073324 | 0,0863484912 | 1,1803225529 | +3,9563847270 | Instável |
-| Exata $n_*$ | 2,442757744697504 | 18,7460888219 | 11,5047241273 | −0,1896509809 | Estável |
+| Exata $n_*$ | 2,442757744697504 | 18,7460888219 | 11,5047241273 | -0,1896509809 | Estável |
 
 No ramo exato, o campo é negativo para $0<x<0,1657877511$, positivo entre os dois pontos e negativo acima do maior. Separatriz é, assim, o ponto menor: as condições iniciais estritamente abaixo dele alcançam a borda $x=0$ em tempo finito; as estritamente acima tendem ao equilíbrio estável. No modelo determinístico, a condição inicial que começa exatamente no ponto instável permanece nele. Para $n_1$, toda condição inicial positiva tende, na evolução para a frente, ao único equilíbrio, e não a zero.
 
@@ -93,7 +93,7 @@ Temos $Q(0)=0$, $Q'(0)=1-\gamma>0$, $Q(1)<0$ e $Q(x)\to+\infty$. Para estabelece
 Para reproduzir as inclinações da lei exata, tome-se qualquer raiz $x_i>0$:
 
 $$
-F_*'(x_i)=\frac{2\pi}{e^{x_i}\psi(1+e^{x_i})}-\frac1{x_i}.
+F_*'(x_i)=\frac{2}{\pi}{e^{x_i}\psi(1+e^{x_i})}-\frac1{x_i}.
 $$
 
 ## Comparação com Muse
