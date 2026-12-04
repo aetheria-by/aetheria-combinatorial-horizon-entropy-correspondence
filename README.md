@@ -21,6 +21,42 @@ O [índice do arquivo histórico](docs/history/README.md) reúne as 22 versões 
 
 Os documentos principais foram revisados em 3 de dezembro de 2026. O texto técnico está em português. O script reproduz alguns valores numéricos, não substitui as demonstrações analíticas e não valida uma interpretação física.
 
+## Versão atual
+
+Os arquivos principais são a **revisão 4, de 3 de dezembro de 2026**. São mais completos que os PDFs v5 de 25 de novembro de 2026 — não use a v5 como referência principal.
+
+## Estrutura do repositório
+
+```
+.
+├── README.md
+├── requirements.txt
+├── docs/
+│   └── current/
+│       ├── calculations-v4.md
+│       ├── calculations-v4.pdf
+│       ├── analysis-v4.md
+│       └── analysis-v4.pdf
+├── notes/
+│   └── dynamics-boundary-equilibria.md
+└── src/
+    └── equilibrium_checks.py
+```
+
+- `docs/current/` — os documentos principais, revisão 4, em Markdown editável e em PDF. Comece por aqui.
+- `notes/dynamics-boundary-equilibria.md` — nota sobre dinâmica, fronteira e equilíbrios: dois equilíbrios exatos contra um único equilíbrio aproximado, com contagem global demonstrada.
+- `src/equilibrium_checks.py` — checagens numéricas selecionadas. Reproduz raízes, inclinações e um coeficiente de fronteira.
+- `requirements.txt` — dependência do script: `mpmath`.
+
+## Como reproduzir as checagens numéricas
+
+```bash
+pip install -r requirements.txt
+python src/equilibrium_checks.py
+```
+
+O script usa 70 dígitos internos e reproduz valores numéricos selecionados. Não é uma simulação física, não substitui as demonstrações analíticas e não valida uma interpretação física.
+
 ## Limites de interpretação
 
 - **Contagem de estados:** $\Omega=\Gamma(n+1)$ é uma hipótese escolhida para calibrar a entropia. Para $n$ não inteiro, $\Gamma$ é uma continuação matemática do fatorial, não uma contagem automaticamente derivada de microestados.
