@@ -17,7 +17,7 @@ Os documentos comparam três inversões da relação de área, incluindo a calib
 
 ## Arquivo histórico
 
-O [índice do arquivo histórico](docs/history/README.md) reúne as 22 versões enviadas, ordenadas pelas revisões declaradas de v2 a v5, e a [reconstrução separada da primeira formulação](docs/history/primeira-formulacao-reconstrucao-historica.pdf), cuja data original não foi estabelecida. As edições históricas preservam o conteúdo matemático das fontes e não substituem os documentos atuais.
+O [índice do arquivo histórico](docs/history/README.md) reúne as 22 versões enviadas e a [reconstrução separada da primeira formulação](docs/history/primeira-formulacao-reconstrucao-historica.pdf), cuja data original não foi estabelecida — 23 arquivos ao todo: 1 reconstrução + 11 sem número de revisão declarado + 2 v2 + 1 v3 + 6 v4 + 2 v5. A ordem é: reconstrução primeiro, depois os sem número declarado, ordenados apenas pelo carimbo de geração dos PDFs de origem, como conveniência de arquivo e não como data confirmada de revisão, e depois as revisões numeradas v2, v3, v4 e v5. “PDF de origem #” aponta a posição na lista de 22 arquivos recebidos, não é um número de versão. As edições históricas preservam o conteúdo matemático das fontes e não substituem os documentos atuais.
 
 Os documentos principais foram revisados em 3 de dezembro de 2026. O texto técnico está em português. O script reproduz alguns valores numéricos, não substitui as demonstrações analíticas e não valida uma interpretação física.
 
@@ -32,11 +32,15 @@ Os arquivos principais são a **revisão 4, de 3 de dezembro de 2026**. São mai
 ├── README.md
 ├── requirements.txt
 ├── docs/
-│   └── current/
-│       ├── calculations-v4.md
-│       ├── calculations-v4.pdf
-│       ├── analysis-v4.md
-│       └── analysis-v4.pdf
+│   ├── current/
+│   │   ├── calculations-v4.md
+│   │   ├── calculations-v4.pdf
+│   │   ├── analysis-v4.md
+│   │   └── analysis-v4.pdf
+│   └── history/
+│       ├── README.md
+│       ├── primeira-formulacao-reconstrucao-historica.pdf
+│       └── [22 PDFs reformulados]
 ├── notes/
 │   └── dynamics-boundary-equilibria.md
 └── src/
@@ -44,6 +48,7 @@ Os arquivos principais são a **revisão 4, de 3 de dezembro de 2026**. São mai
 ```
 
 - `docs/current/` — os documentos principais, revisão 4, em Markdown editável e em PDF. Comece por aqui.
+- `docs/history/` — arquivo histórico, 23 arquivos ao todo. Índice em `docs/history/README.md`. Não substitui a série atual; para a interpretação vigente, consulte os limites de interpretação neste README.
 - `notes/dynamics-boundary-equilibria.md` — nota sobre dinâmica, fronteira e equilíbrios: dois equilíbrios exatos contra um único equilíbrio aproximado, com contagem global demonstrada.
 - `src/equilibrium_checks.py` — checagens numéricas selecionadas. Reproduz raízes, inclinações e um coeficiente de fronteira.
 - `requirements.txt` — dependência do script: `mpmath`.
@@ -71,3 +76,4 @@ Os resultados são condicionais às definições e leis postuladas. Não se afir
 ## Referências de apoio
 
 As fontes matemáticas e as convenções de horizonte são discutidas nos documentos, com referências ao [NIST Digital Library of Mathematical Functions](https://dlmf.nist.gov/5.11), às notas de [Jacobson sobre termodinâmica de buracos negros](https://www.physics.umd.edu/grt/taj/776b/lectures.pdf), ao estudo de [Myung sobre termodinâmica de Schwarzschild–de Sitter](https://arxiv.org/abs/0712.3315) e ao artigo de [Cai e Kim sobre o horizonte aparente FRW](https://arxiv.org/abs/hep-th/0501055). Essas fontes apoiam identidades e convenções, não validam a lei dinâmica proposta neste projeto.
+
