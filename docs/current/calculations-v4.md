@@ -1,0 +1,422 @@
+# Combinatorial Horizon-Entropy Correspondence: cálculo em equações, revisão 4
+
+**Derivação matemática completa:** fórmulas, valores, provas de unicidade e estabilidade, quadraturas de tempo e teste $\lambda$.
+
+## Mapa de equações e resultados
+
+Para $x=R_H/\ell_P>0$, $\tau=t/t_P$ e $A=\pi x^2$:
+
+$$
+n_0=\frac{A}{W_0(A)},\qquad n_1=\frac{A}{W_0(A/e)},\qquad
+\ln\Gamma(n_*+1)=A,\quad n_*>1.
+$$
+
+$$
+\frac{dx}{d\tau}=1-\frac{x}{\ln n},\qquad
+\frac{dx}{d\tau}=1-\lambda\frac{x}{\ln n_*}\quad(\lambda>0).
+$$
+
+A primeira lei é a original e a segunda uma família de teste, não uma dinâmica física derivada. Para $n_1$, o equilíbrio positivo estável é $x\simeq2,5833628796$. Para $n_*$ e $\lambda=1$, há $x_-\simeq0,1657877511$, instável, e $x_+\simeq2,4427577447$, estável. A coalescência na família exata ocorre em $x_c\simeq0,5556882037$, $\lambda_c\simeq1,4859360074$. O corpo a seguir apresenta sem omissões as hipóteses, as contas de entropia e termodinâmica, as quadraturas, as provas globais, a fronteira e os testes numéricos.
+
+## Parte 1. Área, entropia e inversões
+
+### Definições e hipóteses
+
+Sejam $c$ a velocidade da luz, $G_N$ a constante gravitacional, $\hbar$ a constante de Planck reduzida e $k_B$ a constante de Boltzmann. A letra $G_N$ distingue a constante gravitacional da função auxiliar $G(u)$ introduzida mais adiante. Com $R_H>0$:
+
+$$
+\ell_P^2=\frac{\hbar G_N}{c^3},\quad t_P=\frac{\ell_P}{c},\quad A_H=4\pi R_H^2,\quad A\equiv\frac{A_H}{4\ell_P^2}=\pi\frac{R_H^2}{\ell_P^2}=\frac{S_{BH}}{k_B}.
+$$
+
+A proposta estatística é $\Omega=\Gamma(n+1)$ e $S_{fat}/k_B=\ln\Omega=\ln\Gamma(n+1)$. É uma hipótese, não uma regra de contagem derivada. Para $n$ não inteiro, a função gama é continuação matemática do fatorial, não um número de estados inteiros automaticamente. $n_0$, $n_1$ e $n_*$ abaixo são soluções de problemas diferentes. A função $W_0$ é o ramo real principal de Lambert, $W_0(z)e^{W_0(z)}=z$.
+
+Para $n\to\infty$, a [expansão de Stirling](https://dlmf.nist.gov/5.11.E1) dá
+
+$$
+\ln\Gamma(n+1)=n\ln n-n+\tfrac12\ln(2\pi n)+\frac1{12n}-\frac1{360n^3}+\cdots.
+$$
+
+### Três inversões, três significados
+
+**Primeira aproximação, omissão de $-n$.** Resolver $n\ln n=A$ por $y=\ln n$ dá $ye^y=A$, portanto
+
+$$
+n_0=\frac{A}{W_0(A)},\qquad \ln n_0=W_0(A),\qquad
+\ln\Gamma(n_0+1)\simeq A-n_0+\tfrac12\ln(2\pi n_0).
+$$
+
+O déficit relativo dominante é $[A-\ln\Gamma(n_0+1)]/A\simeq1/W_0(A)$. Além disso, $dn_0/dA=1/(1+\ln n_0)$ e $d(S_{fat}/k_B)/dA=\psi(n_0+1)/(1+\ln n_0)\sim W_0(A)/(1+W_0(A))$.
+
+**Segunda aproximação, retenção de $-n$.** Resolver $n(\ln n-1)=A$, pondo $y=\ln n-1$, dá $ye^y=A/e$. Assim,
+
+$$
+n_1=\frac{A}{W_0(A/e)},\qquad \ln n_1=1+W_0(A/e),\qquad \frac{dn_1}{dA}=\frac{1}{\ln n_1}.
+$$
+
+O limite $n_1(0)=e$ é definido por continuidade; a fórmula com $A/W_0(A/e)$ é $0/0$ na substituição direta. Como $\psi=d\ln\Gamma/dn$,
+
+$$
+\frac{d(S_{fat}/k_B)}{dA}=\frac{\psi(n_1+1)}{\ln n_1}
+=1+\frac{1}{2n_1\ln n_1}-\frac{1}{12n_1^2\ln n_1}+\cdots.
+$$
+
+No mesmo ramo, $\ln\Gamma(n_1+1)-A=\tfrac12\ln(2\pi n_1)+1/(12n_1)+\cdots$, não zero. O antigo valor $0,99636761$ misturava o coeficiente $W/(1+W)$ do ramo $n_0$ com $W_0(A/e)$ do ramo $n_1$ e não é o coeficiente derivado de $n_1$.
+
+**Igualdade exata.** Escolhemos $n_*(A)>1$ como a única solução de
+
+$$
+\ln\Gamma(n_*+1)=A,\qquad A>0.
+$$
+
+Ela é única pois $\ln\Gamma(n+1)$ cresce estritamente para $n\ge1$, já que $\psi(n+1)\ge\psi(2)=1-\gamma>0$. Para $0<n<1$ seu logaritmo é negativo pela estrita convexidade de $\ln\Gamma$ entre $\Gamma(1)=\Gamma(2)=1$. O ramo exato tem $n_*\to1$ quando $A\downarrow0$. Sua derivada satisfaz $dn_*/dA=1/\psi(n_*+1)$ e, por construção, $d(S_{fat}/k_B)/dA=1$.
+
+Em $A$ enorme, uma correção de primeira ordem ao redor de $n_1$ é
+
+$$
+n_*\simeq n_1-\frac{\tfrac12\ln(2\pi n_1)}{\ln n_1}.
+$$
+
+A fórmula corrigida é estimativa, apenas a definição pela gama zera exatamente o resíduo.
+
+### Verificação numérica da calibração
+
+Para o exemplo hipotético $A=10^{122}$, com arredondamento:
+
+| Quantidade | Valor | Interpretação |
+|---|---:|---|
+| $W_0(A)$ | $275,297528909158$ | ramo $n_0$ |
+| $n_0$ | $3,63243362177\times10^{119}$ | omite $-n$ |
+| $\ln\Gamma(n_0+1)$ | $9,96367566\times10^{121}$ | déficit relativo $\simeq0,363243362\%$ |
+| $W_0(A/e)$ | $274,301154737577$ | ramo $n_1$ |
+| $n_1$ | $3,64562810885\times10^{119}$ | retém $-n$ |
+| $\ln\Gamma(n_1+1)-A$ | $138,569515902$ | resíduo relativo $1,385695159\times10^{-120}$ |
+| $n_*-n_1$ | $\simeq-0,50333794$ | correção de primeira ordem |
+| primeiro corretivo de $d(S_{fat}/k_B)/dA$ | $4,981838\times10^{-123}$ | no ramo $n_1$ |
+
+A diferença relativa entre $n_*$ e $n_1$ é cerca de $1,38\times10^{-120}$. A precisão numérica da parametrização não fornece uma derivação independente de $n$, de $\Omega$ nem dos microestados.
+
+## Parte 2. Termodinâmica, qual horizonte?
+
+As mesmas expressões formais dos arquivos-base são
+
+$$
+E_H=\frac{c^4R_H}{2G_N},\quad S_{BH}=\frac{k_B\pi R_H^2c^3}{\hbar G_N},\quad V_H=\frac{4\pi R_H^3}{3},\quad dE_H=\frac{c^4}{2G_N}dR_H.
+$$
+
+**Schwarzschild.** Para um buraco negro neutro e não rotativo, $R_H=R_S$ e $T_H=\hbar c/(4\pi k_B R_H)$. Logo $T_HdS_{BH}=c^4dR_H/(2G_N)=dE_H$ e $E_H-T_HS_{BH}=E_H/2$, não zero. A primeira lei padrão fecha nessas variáveis sem o termo de pressão usado na versão antiga. Não se deduz daí $w=1/3$. Ver [notas de Jacobson sobre termodinâmica de buracos negros](https://www.physics.umd.edu/grt/taj/776b/lectures.pdf).
+
+**de Sitter.** Para o horizonte cosmológico de de Sitter puro, adota-se $T_{GH}=\hbar c/(2\pi k_BR_H)$, com a normalização correspondente. Então $T_{GH}dS_{BH}=2dE_H$. Se, adicionalmente, se impõe a convenção formal $dE_H=T_{GH}dS_{BH}-P_{caminho}dV_H$ ao longo da família parametrizada por $R_H$,
+
+$$
+P_{caminho}=\frac{c^4}{8\pi G_NR_H^2},\qquad
+\rho_H=\frac{E_H}{V_H}=\frac{3c^4}{8\pi G_NR_H^2},\qquad
+\frac{P_{caminho}}{\rho_H}=\frac13.
+$$
+
+Essa é uma pressão formal de caminho, dependente da energia, temperatura, volume e convenção adotados, não uma pressão local física estabelecida, nem demonstra radiação ou uma equação de estado. Para o conteúdo de vácuo de de Sitter, $p_{dS}=-\rho_H$ e $w=-1$, com $\rho_H$ entendida como densidade de energia. Há sutilezas de normalização e energia em horizontes cosmológicos, veja a discussão de [Myung](https://arxiv.org/abs/0712.3315). As duas identificações de horizonte não devem ser misturadas.
+
+## Parte 3. Contagens e evolução temporal
+
+### Das contagens à equação reduzida
+
+As expressões postuladas nos documentos-base são
+
+$$
+N_{surface}=\frac{4\pi R_H^2}{\ell_P^2}=4\pi x^2,\quad
+N_{volume}=\frac{3V_H}{\ell_P^3\ln n}=\frac{4\pi x^3}{\ln n},\quad x=\frac{R_H}{\ell_P}.
+$$
+
+Consequentemente, $N_{volume}/N_{surface}=x/\ln n$. Para $n=n_1$ e $A=10^{122}$,
+
+$$
+\frac{N_{volume}}{N_{surface}}=\frac{\sqrt{A/\pi}}{1+W_0(A/e)}\simeq2,0493542\times10^{58}.
+$$
+
+Em grandes raios, $N_{volume}\sim R_H^3/\ln R_H$, enquanto $N_{surface}\sim R_H^2$. Nenhuma dessas contagens é derivada de graus de liberdade físicos, e $N_{volume}$ não deve ser substituída por $n_1$.
+
+Agora, **somente como hipótese dinâmica**, seja $V=V_H$ e
+
+$$
+\frac{dV}{dt}=c\ell_P^2(N_{surface}-N_{volume}),\qquad \tau=\frac{t}{t_P}.
+$$
+
+Como $dV_H/dt=4\pi R_H^2dR_H/dt$, para $x>0$ obtemos
+
+$$
+\frac{dR_H}{dt}=c\left(1-\frac{x}{\ln n}\right),\qquad
+\frac{dx}{d\tau}=F(x)=1-\frac{x}{\ln n}.
+$$
+
+O cancelamento de $R_H^2$ não é válido na borda $R_H=0$. O sinal negativo existe no exemplo de raio grande, não em todos os raios positivos. A derivada de entropia satisfaz, para cada ramo,
+
+$$
+\frac{dS_{fat}}{dt}=k_B\frac{d(S_{fat}/k_B)}{dA}\frac{2\pi R_H}{\ell_P^2}\frac{dR_H}{dt}.
+$$
+
+No ramo $n_1$ o coeficiente é $\psi(n_1+1)/\ln n_1>0$; no exato é 1. Assim o sinal acompanha o de $dR_H/dt$, mas isso não demonstra uma lei universal para a entropia total ou para o Universo.
+
+### Equilíbrios de $n_1$ e $n_*$ na lei original
+
+Defina $L_1(x)=1+W_0(\pi x^2/e)$ e $L_*(x)=\ln n_*(\pi x^2)$. Os campos são $F_1=1-x/L_1$ e $F_*=1-x/L_*$. Valores obtidos numericamente, com $F'$ derivada do campo em relação a $x$ na escala $\tau$:
+
+| Ramo | $x_{eq}$ | $A=\pi x_{eq}^2$ | $n$ | $F'(x_{eq})$ | Classificação |
+|---|---:|---:|---:|---:|---|
+| $n_1$ | 2,583362879643837 | 20,9662472251 | 13,2415932536 | −0,2034155869 | estável |
+| $n_*$ | 0,165787751073324 | 0,0863484912 | 1,1803225529 | +3,9563847270 | instável |
+| $n_*$ | 2,442757744697504 | 18,7460888219 | 11,5047241273 | −0,1896509809 | estável |
+
+No campo aproximado toda condição inicial positiva tende ao único equilíbrio. No exato, $F_*<0$ abaixo do equilíbrio menor, $F_*>0$ entre eles e $F_*<0$ acima do maior. A condição exatamente no menor permanece nele na equação determinística; abaixo dele há chegada à borda em tempo finito; acima dele a solução tende ao maior, que só é alcançado no limite de tempo infinito. A prova global, sem depender de uma varredura, vem adiante.
+
+### Tempo integrado, não apenas uma taxa local
+
+Em qualquer intervalo que não atravesse um zero do campo e no qual $F$ não muda de sinal, a solução obedece à quadratura exata
+
+$$
+\tau-\tau_0=\int_{x_0}^{x}\frac{ds}{F(s)},\qquad t-t_0=t_P(\tau-\tau_0).
+$$
+
+Para contração de $x_0$ até $x_f$, com $x_0>x_f$ e $s>L(s)$ em todo o intervalo, essa quadratura é
+
+$$
+\Delta\tau=\int_{x_f}^{x_0}\frac{L(s)}{s-L(s)}\,ds.
+$$
+
+Usar $L=L_1$ ou $L=L_*$ dá, respectivamente, as integrais exatas da dinâmica aproximada ou da exata. Para o ramo exato $L_*$ é definida implicitamente pela gama; não se substitui por $L_1$ sem marcar a aproximação. A integral até qualquer $x_f$ acima do equilíbrio estável é finita; quando $x_f\downarrow x_s$, $F(x)\sim F'(x_s)(x-x_s)$ e ela diverge logaritmicamente. Assim o tempo de chegada ao próprio equilíbrio é infinito; a distância diminui assintoticamente como $C e^{F'(x_s)\tau}$.
+
+Na região inferior do ramo exato, para $0<x_0<x_u$,
+
+$$
+T-\tau_0=\int_0^{x_0}\frac{L_*(s)}{s-L_*(s)}\,ds<\infty.
+$$
+
+Essa integral até zero é imprópria, mas convergente pela expansão de fronteira abaixo. Para a condição inicial deste exemplo, $x_{\rm inicial}=0,1$, o cálculo numérico independente dá $T-\tau_0\simeq0,07237702457675$ em unidades de $t_P$. Esse exemplo extrapola matematicamente o postulado e não é um tempo físico validado.
+
+A escala **instantânea** inicial, diferente do tempo integrado, é
+
+$$
+\tau_{inst}=\frac{x_0}{|F(x_0)|}=\frac{x_0L(x_0)}{x_0-L(x_0)}\simeq L(x_0),
+$$
+
+quando $x_0\gg L(x_0)$. Para $A_0=10^{122}$ e $n_1$, $x_0=5,64189583548\times10^{60}$ e $\tau_{inst}\simeq275,3011547376$, isto é, $t_{inst}\simeq275,3011547376\,t_P$. Não é o tempo de contração total nem o de equilíbrio.
+
+### Integração assintótica controlada em raios grandes
+
+No ramo $n_1$, ponha $u=W_0(\pi x^2/e)>0$, de modo que $L_1=1+u$ e
+
+$$
+d\ln x=\frac12\left(1+\frac1u\right)du,\qquad
+J(u)=\frac{u^2}{4}+u+\frac12\ln u,\qquad dJ=\frac{L_1}{x}dx.
+$$
+
+A integral exata pode ser decomposta, sem trocar igualdade por aproximação, em
+
+$$
+\Delta\tau=J(u_0)-J(u_f)+\int_{x_f}^{x_0}\frac{L_1(s)^2}{s[s-L_1(s)]}\,ds.
+$$
+
+Se $L_1(s)/s\le\varepsilon<1$ em todo o intervalo, a última parcela é positiva e limitada superiormente por $\frac{\varepsilon}{1-\varepsilon}[J(u_0)-J(u_f)]$. Como $d(L_1/x)/dx<0$ para $x>0$, pode-se tomar $\varepsilon=L_1(x_f)/x_f$.
+
+Exemplo concreto: $A_0=10^{122}$, $x_f=10^{10}$. Então $u_0=274,301154737577$, $u_f=42,448148451095$, $J(u_0)=19087,3891406335$, $J(u_f)=494,7836168300$ e
+
+$$
+18592,6055238035\le\Delta\tau\le18592,6056045850.
+$$
+
+Aqui $\varepsilon\simeq4,344814845\times10^{-9}$ e a correção é menor que $0,000080782$. É o tempo de um intervalo explicitamente escolhido, não o tempo total até o equilíbrio, que diverge. A aproximação em grandes raios também descreve o termo dominante para $n_*$, pois $L_*-L_1\to0$ quando $A\to\infty$; para o cálculo exato ou raios pequenos deve-se usar a quadratura de $L_*$.
+
+## Fronteira $x\to0^+$
+
+Sejam $b=1-\gamma=0,422784335098467\ldots$ e $a=\zeta(2)-1$. Usando $\psi(2)=b$ e $\psi'(2)=a$, a partir dos [valores da digama](https://dlmf.nist.gov/5.4.E14) e suas relações de recorrência, $\ln\Gamma(2+\delta)=b\delta+\tfrac12a\delta^2+O(\delta^3)$. Invertendo,
+
+$$
+n_*=1+\frac{A}{b}-\frac{a}{2b^3}A^2+O(A^3),\qquad
+\ln n_*=\frac{A}{b}-\frac{\zeta(2)-\gamma}{2b^3}A^2+O(A^3).
+$$
+
+Com $A=\pi x^2$, para a lei original $\lambda=1$,
+
+$$
+F_*(x)=1-\frac{b}{\pi x}-\frac{\zeta(2)-\gamma}{2b}x+O(x^3)\longrightarrow-\infty.
+$$
+
+Para uma solução na bacia inferior que chega à borda no instante $T$,
+
+$$
+T-\tau\sim\frac{\pi x^2}{2b},\qquad x(\tau)\sim\sqrt{\frac{2b}{\pi}(T-\tau)}.
+$$
+
+Essa é chegada em tempo finito apenas como limite de soluções com $x>0$. Na expressão original de $N_{volume}$ ocorre $0/0$ em $x=0$, mas no limite $N_{volume}\sim4bx\to0$ e $N_{surface}=4\pi x^2\to0$. Pode-se **escolher** estender continuamente a taxa de volume com valor zero em $V=0$ e manter $V=0$ depois da chegada. Isso é uma regra adicional para a variável $V$, não substituição válida na fórmula original, não remove a singularidade de $F_*$ e não faz de $x=0$ equilíbrio do campo reduzido, que ali não está definido. Tampouco estabelece qualquer continuação física.
+
+Em contraste, $n_1=e+A+O(A^2)$, $\ln n_1=1+A/e+O(A^2)$ e
+
+$$
+F_1(x)=1-x+\frac{\pi}{e}x^3+O(x^5)\longrightarrow1.
+$$
+
+A extensão escolhida $F_1(0)=1$ aponta para fora; ela também não segue diretamente do cancelamento do fator $x^2$ na lei de volume. A diferença surge porque $n_1$ resolve $n\ln n-n=A$ fora de sua região assintótica, dando $n_1\to e$ em vez de $n_*\to1$. No próprio equilíbrio aproximado, $\ln\Gamma(n_1+1)-A\simeq2,21691208$, cerca de $10,57\%$ de $A$.
+
+## Provas globais de equilíbrio e teste de robustez matemática $\lambda$
+
+### Unicidade no ramo aproximado
+
+Para $F_1=0$, $x=\ln n_1$ e $n_1=e^x$. A equação $n_1(\ln n_1-1)=\pi x^2$ torna-se
+
+$$
+(x-1)e^x=\pi x^2,\quad x>1,\qquad h(x)=\frac{(x-1)e^x}{\pi x^2}.
+$$
+
+Para $x>1$,
+
+$$
+\frac{d}{dx}\ln h(x)=\frac{x^2-2x+2}{x(x-1)}>0.
+$$
+
+Como $h(1^+)=0$ e $h(\infty)=\infty$, há exatamente uma raiz. O campo tem sinais $+$ antes e $-$ depois dela, estabelecendo estabilidade e a convergência de todas as condições iniciais positivas.
+
+### Introdução controlada de $\lambda$
+
+O teste modifica apenas o peso da contagem de volume na lei postulada:
+
+$$
+\frac{dV}{dt}=c\ell_P^2(N_{surface}-\lambda N_{volume}),\quad
+\frac{dx}{d\tau}=F_\lambda(x)=1-\lambda\frac{x}{\ln n_*},\quad
+\ln\Gamma(n_*+1)=\pi x^2,\quad\lambda>0,\;x>0.
+$$
+
+Aqui $V=V_H=4\pi\ell_P^3x^3/3\propto x^3$. $\lambda=1$ recupera a lei original. **$\lambda$ é um parâmetro matemático introduzido para testar robustez**, não uma grandeza física medida, uma barra de erro experimental ou uma incerteza física estimada. Os resultados só demonstram propriedades da família de equações escolhida.
+
+### Construção da função dos equilíbrios
+
+Sejam
+
+$$
+u=\ln n_*>0,\quad G(u)=\ln\Gamma(1+e^u),\quad
+x(u)=\sqrt{\frac{G(u)}{\pi}},\quad
+\Lambda(u)=\frac{u}{x(u)}=\frac{\sqrt\pi\,u}{\sqrt{G(u)}}.
+$$
+
+$G(0)=0$ e $G\'(u)=e^u\psi(1+e^u)>0$ para $u\ge0$, portanto $G(u)>0$ para $u>0$ e $x(u)$ cresce estritamente de zero a infinito. A equivalência entre equilíbrio positivo e $\lambda=\Lambda(u)$ é válida no domínio positivo. Embora a expressão original de $\Lambda$ seja $0/0$ em $u=0$, seu limite é $0$; definimos $\Lambda(0)=0$ por continuidade. Essa extensão da função auxiliar não transforma $x=0$ em equilíbrio da dinâmica.
+
+### Prova de $G'''(u)>0$ no domínio necessário
+
+Para $z=e^u\ge1$, o [produto de Euler para a gama](https://dlmf.nist.gov/5.8.E2), diferenciado, fornece
+
+$$
+G'''(u)=z\left[-\gamma+\sum_{k=1}^{\infty}\left(\frac1k-\frac{k(k-z)}{(k+z)^3}\right)\right].
+$$
+
+As parcelas entre parênteses devem permanecer combinadas: as duas séries separadas divergem. Em compactos de $u\ge0$, os termos combinados e suas derivadas necessárias são uniformemente $O(k^{-2})$, justificando a diferenciação termo a termo. Cada parcela combinada é positiva: se $k<z$, a segunda fração é negativa; se $k\ge z$, $(k+z)^3>k^2(k-z)$. A parcela $k=1$ é pelo menos 1 para $z\ge1$. Logo
+
+$$
+G'''(u)\ge(1-\gamma)e^u=b e^u>0,\qquad u\ge0.
+$$
+
+A cota é demonstrada apenas no domínio necessário, não para todo $u$ real.
+
+### Convexidade estrita, limites e máximo único
+
+Defina $H(u)=uG'(u)-2G(u)$. Por diferenciação,
+
+$$
+H(0)=0,\quad H'(0)=-b<0,\quad H''(u)=uG'''(u)>0\;(u>0),\quad H''(0)=0,\quad
+\Lambda'(u)=-\frac{\sqrt\pi H(u)}{2G(u)^{3/2}}.
+$$
+
+Portanto $H$ é estritamente convexa em $u>0$ e inicialmente negativa, pois $H'(0)=-b<0$. Uma função estritamente convexa não pode ter três zeros distintos: no zero intermediário, a desigualdade estrita em relação à corda entre os zeros extremos seria incompatível com valor zero. Como $H(0)=0$, há no máximo um zero positivo. Pela expansão de Stirling, $G(u)=e^u(u-1)+O(u)$, $G'(u)\sim ue^u$ e $H(u)\sim u^2e^u\to+\infty$. Assim $H$ é negativa logo à direita da origem e positiva para $u$ suficientemente grande; por continuidade, há pelo menos um zero positivo. Conclui-se que existe exatamente um, $u_c$. Como $\Lambda'(u)=-\sqrt{\pi}H/(2G^{3/2})$, $\Lambda$ cresce estritamente até $u_c$ e decresce estritamente depois.
+
+As duas extremidades não são omitidas:
+
+$$
+G(u)=bu+O(u^2),\quad \Lambda(u)\sim\sqrt{\frac{\pi}{b}}\sqrt u\to0\quad(u\downarrow0),
+$$
+
+$$
+G(u)\sim e^u(u-1),\quad \Lambda(u)\sim\sqrt{\pi u}\,e^{-u/2}\to0\quad(u\to\infty).
+$$
+
+Logo o máximo único é global. A condição crítica $H(u_c)=0$ e as definições dão
+
+$$
+\begin{aligned}
+u_c&=0,8257171108208020, & x_c&=0,5556882037348046,\\
+n_c&=e^{u_c}=2,283517713584405, & \lambda_c&=1,4859360074068902.
+\end{aligned}
+$$
+
+Para evitar ambiguidade entre variáveis, defina a composição $\mathcal{L}(x)=\Lambda(u(x))$. No ponto crítico, $dx/du=x_c/u_c=1/\lambda_c$, e a regra da cadeia fornece
+
+$$
+\Lambda_{uu}(u_c)\simeq-1,0401105336\ne0,\qquad
+\mathcal{L}_{xx}(x_c)=\lambda_c^2\Lambda_{uu}(u_c)\simeq-2,2965701097,
+$$
+
+$$
+F_{\lambda_c,xx}(x_c)=\frac{\mathcal{L}_{xx}(x_c)}{\lambda_c}=\lambda_c\Lambda_{uu}(u_c)\simeq-1,5455376936.
+$$
+
+Já a derivada de $F_{\lambda_c}(x(u))$ duas vezes em $u$ é $\Lambda_{uu}(u_c)/\lambda_c\simeq-0,6999699371$, um valor diferente. Também $H'(u_c)\simeq1,1213802316>0$. O máximo é quadrático e não degenerado.
+
+### Contagem, estabilidade e bacias
+
+Como $F_\lambda=1-\lambda/\Lambda(u)$ e $x(u)$ cresce, obtemos:
+
+| Parâmetro | Equilíbrios positivos | Sinal e evolução |
+|---|---|---|
+| $0<\lambda<\lambda_c$ | dois, $x_-<x_+$ | $F<0$ abaixo de $x_-$, $F>0$ entre eles, $F<0$ acima de $x_+$; $x_-$ instável, $x_+$ estável |
+| $\lambda=\lambda_c$ | um, $x_c$ | $F<0$ dos dois lados; semiestável, atrai pela direita e repele pela esquerda |
+| $\lambda>\lambda_c$ | nenhum | $F<0$ em todo $x>0$; todas as trajetórias positivas chegam à borda em tempo finito |
+
+Nos pontos simples, $F_\lambda'(x_i)=\mathcal{L}'(x_i)/\lambda$: positivo na raiz menor, negativo na maior. Na condição exatamente igual a uma raiz positiva, a solução permanece nela. A chegada à borda em tempo finito ocorre: para $0<\lambda<\lambda_c$, se $0<x_{\rm inicial}<x_-$; para $\lambda=\lambda_c$, se $0<x_{\rm inicial}<x_c$; e para $\lambda>\lambda_c$, para qualquer $x_{\rm inicial}>0$ finito. Nos dois casos abaixo do limiar, entre a raiz instável e a estável a solução cresce até $x_+$, e acima da raiz estável decresce em direção a $x_+$; no limiar, a solução em $x_c$ fica parada e as iniciadas acima tendem a $x_c$ em tempo infinito. O caso de referência $\lambda=1<\lambda_c$ tem exatamente as duas raízes da tabela anterior.
+
+Para verificar as inclinações, em um equilíbrio com $u=\ln n_*$,
+
+$$
+F_\lambda'(x)= -\frac1x+\frac{2\pi x}{u e^u\psi(1+e^u)}.
+$$
+
+Em $\lambda=1$, $u=x$, e isso se reduz a $2\pi/[e^x\psi(1+e^x)]-1/x$. Para $\lambda=0,5$, as raízes são $x_-\simeq0,0703415202$ e $x_+\simeq8,4584518276$; para $\lambda=1,4$, $x_-\simeq0,3434213206$ e $x_+\simeq0,9390632675$. Esses exemplos conferem a classificação, mas não substituem a prova global.
+
+Perto do limiar inferior em $\lambda$, $x_-\sim b\lambda/\pi$ quando $\lambda\to0^+$ e $x_+\to\infty$. Exatamente em $\lambda=0$, fora do domínio desse teste, $F_0\equiv1$ para $x>0$ e não há equilíbrio. Perto do limiar superior pela esquerda,
+
+$$
+x_\pm=x_c\pm\sqrt{\frac{2(\lambda_c-\lambda)}{|\mathcal{L}_{xx}(x_c)|}}+o\!\left(\sqrt{\lambda_c-\lambda}\right),
+$$
+
+com coeficiente $\sqrt{2/|\mathcal{L}_{xx}(x_c)|}\simeq0,9332008889$. A coalescência é, portanto, do tipo sela-nó na família matemática.
+
+### Fronteira e tempo com $\lambda>0$
+
+Como $V=V_H=4\pi\ell_P^3x^3/3$, a fronteira $V=0$ corresponde a $x=0$. A expansão correta para a família é
+
+$$
+F_\lambda(x)=1-\frac{\lambda b}{\pi x}-\lambda\frac{\zeta(2)-\gamma}{2b}x+O(x^3),\qquad x\downarrow0.
+$$
+
+Em particular,
+
+$$
+F_\lambda(x)=-\frac{\lambda(1-\gamma)}{\pi x}+1+o(1/x)\longrightarrow-\infty.
+$$
+
+Assim, $x=0$ é uma fronteira singular, não um equilíbrio: a equação reduzida $dx/d\tau=1-\lambda x/\ln n_*$ é indefinida ali, mesmo que se estenda continuamente a taxa de volume.
+
+Logo, para as trajetórias que alcançam a borda,
+
+$$
+T-\tau\sim\frac{\pi x^2}{2\lambda b},\qquad
+x(\tau)\sim\sqrt{\frac{2\lambda b}{\pi}(T-\tau)}.
+$$
+
+A quadratura no trecho de contração é $\Delta\tau=\int_{x_f}^{x_{\rm inicial}} L_*(s)/[\lambda s-L_*(s)]\,ds$, quando $\lambda s>L_*(s)$ no intervalo. Sua versão imprópria em $x_f=0$ é finita nos casos indicados. Para $\lambda=1$ e $x_{\rm inicial}=0,1$, ela dá $T/t_P\simeq0,07237702458$.
+
+<div style="break-before: page;"></div>
+
+### O que o teste não prova
+
+O limiar mostra que a contagem e o tipo de equilíbrios **mudam na família escolhida** ao variar o peso de volume. Ele não mede a sensibilidade a erros físicos conhecidos, não deriva a lei, não valida as contagens, não estabelece uma transição cosmológica e não prova colapso, remanescente, formação ou evolução de um horizonte real. A extrapolação a raios de ordem de $\ell_P$ é particularmente incerta. Para uma proposta física são necessárias definições operacionais de $n$ e dos graus de liberdade, tratamento da integralidade, identificação correta do horizonte, origem independente de $N_{volume}$, lei dinâmica e termo de trabalho, além de confronto com observações e domínio de validade.
+
+## Conferências e fontes
+
+Os documentos-base são *Análise em três partes, revisada v3* e *Cálculo em equações, revisado v3*. A nota analítica de dinâmica v4 foi incorporada e ampliada com o teste $\lambda$ e com a integração temporal acima. Muse conferiu os valores críticos e a quadratura numérica e criticou a redação proposta: apontou a distinção entre derivadas em $u$ e em $x$, a convexidade estrita, os limites nas duas pontas e a distinção entre extensão e equilíbrio na borda. A presente versão incorpora essas correções e deixa explícita a regra da cadeia. Os valores são arredondados; as igualdades exatas e as aproximações estão identificadas.
+
+Fontes das identidades especiais: [NIST DLMF, Stirling](https://dlmf.nist.gov/5.11), [produto de Euler](https://dlmf.nist.gov/5.8.E2) e [digama](https://dlmf.nist.gov/5.4.E14). Para as convenções de horizonte, [Jacobson, Introductory Lectures on Black Hole Thermodynamics](https://www.physics.umd.edu/grt/taj/776b/lectures.pdf) e [Myung, Thermodynamics of Schwarzschild-de Sitter black hole](https://arxiv.org/abs/0712.3315). Essas fontes fundamentam identidades e convenções, não validam o modelo dinâmico postulado.
