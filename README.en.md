@@ -1,3 +1,8 @@
+**Languages:**
+
+| 🇧🇷<br>**[Português](README.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|
+
 > English translation of the Portuguese original: [README.md](README.md). The Portuguese text is authoritative.
 
 # Combinatorial Correspondence between Horizon and Entropy
