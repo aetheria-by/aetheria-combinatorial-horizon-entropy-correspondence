@@ -1,3 +1,8 @@
+**Idiomas:**
+
+| 🇧🇷<br>**[Português](README.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|
+
 # Correspondência combinatória entre horizonte e entropia
 
 **Aetheria · investigação matemática exploratória**
