@@ -1,3 +1,8 @@
+**Языки:**
+
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
+
 > Перевод с португальского оригинала: [README.md](README.md). Авторитетным является португальский текст.
 
 # Исторический архив
@@ -16,32 +21,32 @@
 
 | Точная установленная версия | Исходный PDF № | PDF |
 |---|---:|---|
-| Анализ в трёх частях — ревизия v4 | 02 | [PDF](analise-em-tres-partes-revisao-v4-fonte-02.pdf) |
-| Вычисление в уравнениях — ревизия v4 | 05 | [PDF](calculo-em-equacoes-revisao-v4-fonte-05.pdf) |
-| Вычисление в уравнениях — ревизия v4 | 12 | [PDF](calculo-em-equacoes-revisao-v4-fonte-12.pdf) |
-| Анализ в трёх частях — ревизия v4 | 13 | [PDF](analise-em-tres-partes-revisao-v4-fonte-13.pdf) |
-| Вычисления и уравнения — ревизия v4 | 08 | [PDF](calculos-e-equacoes-revisao-v4-fonte-08.pdf) |
-| Аналитический отчёт — ревизия v4 | 14 | [PDF](relatorio-analitico-revisao-v4-fonte-14.pdf) |
+| Анализ в трёх частях — ревизия v4 | 02 | [PDF](analise-em-tres-partes-revisao-v4-fonte-02.ru.pdf) |
+| Вычисление в уравнениях — ревизия v4 | 05 | [PDF](calculo-em-equacoes-revisao-v4-fonte-05.ru.pdf) |
+| Вычисление в уравнениях — ревизия v4 | 12 | [PDF](calculo-em-equacoes-revisao-v4-fonte-12.ru.pdf) |
+| Анализ в трёх частях — ревизия v4 | 13 | [PDF](analise-em-tres-partes-revisao-v4-fonte-13.ru.pdf) |
+| Вычисления и уравнения — ревизия v4 | 08 | [PDF](calculos-e-equacoes-revisao-v4-fonte-08.ru.pdf) |
+| Аналитический отчёт — ревизия v4 | 14 | [PDF](relatorio-analitico-revisao-v4-fonte-14.ru.pdf) |
 
 ## Ревизия v5
 
 | Точная установленная версия | Исходный PDF № | PDF |
 |---|---:|---|
-| Анализ в трёх частях — ревизия v5 | 03 | [PDF](analise-em-tres-partes-revisao-v5.pdf) |
-| Вычисление в уравнениях — ревизия v5 | 06 | [PDF](calculo-em-equacoes-revisao-v5.pdf) |
+| Анализ в трёх частях — ревизия v5 | 03 | [PDF](analise-em-tres-partes-revisao-v5.ru.pdf) |
+| Вычисление в уравнениях — ревизия v5 | 06 | [PDF](calculo-em-equacoes-revisao-v5.ru.pdf) |
 
 ## Ревизия v3
 
 | Точная установленная версия | Исходный PDF № | PDF |
 |---|---:|---|
-| Вычисление в уравнениях — ревизия v3 | 04 | [PDF](calculo-em-equacoes-revisao-v3.pdf) |
+| Вычисление в уравнениях — ревизия v3 | 04 | [PDF](calculo-em-equacoes-revisao-v3.ru.pdf) |
 
 ## Ревизия v2
 
 | Точная установленная версия | Исходный PDF № | PDF |
 |---|---:|---|
-| Анализ в трёх частях — математическая ревизия v2 | 01 | [PDF](analise-em-tres-partes-revisao-v2.pdf) |
-| Вычисление в уравнениях — ревизия v2 | 11 | [PDF](calculo-em-equacoes-revisao-v2.pdf) |
+| Анализ в трёх частях — математическая ревизия v2 | 01 | [PDF](analise-em-tres-partes-revisao-v2.ru.pdf) |
+| Вычисление в уравнениях — ревизия v2 | 11 | [PDF](calculo-em-equacoes-revisao-v2.ru.pdf) |
 
 ## Без указанного номера ревизии
 
@@ -49,23 +54,23 @@
 
 | Точная установленная версия | Исходный PDF № | PDF |
 |---|---:|---|
-| Фундаментальные уравнения — без указанного номера ревизии | 07 | [PDF](equacoes-fundamentais-sem-revisao-declarada.pdf) |
-| Синтетическое вычисление — без указанного номера ревизии | 22 | [PDF](calculo-sintetico-sem-revisao-declarada.pdf) |
-| Полное вычисление — без указанного номера ревизии | 21 | [PDF](calculo-completo-sem-revisao-declarada.pdf) |
-| Математическая модель — без указанного номера ревизии | 10 | [PDF](modelo-matematico-sem-revisao-declarada.pdf) |
-| Математическая формализация — без указанного номера ревизии | 09 | [PDF](formalizacao-matematica-sem-revisao-declarada.pdf) |
-| Исправленная модель — без указанного номера ревизии | 16 | [PDF](modelo-corrigido-sem-revisao-declarada.pdf) |
-| Исправленные вычисления — без указанного номера ревизии | 19 | [PDF](calculos-corrigidos-sem-revisao-declarada.pdf) |
-| Вычисления и объяснения — без указанного номера ревизии | 20 | [PDF](calculos-e-explicacoes-sem-revisao-declarada.pdf) |
-| Чистые вычисления и объяснения — без указанного номера ревизии | 15 | [PDF](calculos-puros-e-explicacoes-sem-revisao-declarada.pdf) |
-| Анализ в трёх частях — обновление без указанного номера ревизии | 17 | [PDF](analise-em-tres-partes-atualizada-sem-revisao-declarada.pdf) |
-| Вычисление только в уравнениях — обновление без указанного номера ревизии | 18 | [PDF](calculo-apenas-equacoes-atualizado-sem-revisao-declarada.pdf) |
+| Фундаментальные уравнения — без указанного номера ревизии | 07 | [PDF](equacoes-fundamentais-sem-revisao-declarada.ru.pdf) |
+| Синтетическое вычисление — без указанного номера ревизии | 22 | [PDF](calculo-sintetico-sem-revisao-declarada.ru.pdf) |
+| Полное вычисление — без указанного номера ревизии | 21 | [PDF](calculo-completo-sem-revisao-declarada.ru.pdf) |
+| Математическая модель — без указанного номера ревизии | 10 | [PDF](modelo-matematico-sem-revisao-declarada.ru.pdf) |
+| Математическая формализация — без указанного номера ревизии | 09 | [PDF](formalizacao-matematica-sem-revisao-declarada.ru.pdf) |
+| Исправленная модель — без указанного номера ревизии | 16 | [PDF](modelo-corrigido-sem-revisao-declarada.ru.pdf) |
+| Исправленные вычисления — без указанного номера ревизии | 19 | [PDF](calculos-corrigidos-sem-revisao-declarada.ru.pdf) |
+| Вычисления и объяснения — без указанного номера ревизии | 20 | [PDF](calculos-e-explicacoes-sem-revisao-declarada.ru.pdf) |
+| Чистые вычисления и объяснения — без указанного номера ревизии | 15 | [PDF](calculos-puros-e-explicacoes-sem-revisao-declarada.ru.pdf) |
+| Анализ в трёх частях — обновление без указанного номера ревизии | 17 | [PDF](analise-em-tres-partes-atualizada-sem-revisao-declarada.ru.pdf) |
+| Вычисление только в уравнениях — обновление без указанного номера ревизии | 18 | [PDF](calculo-apenas-equacoes-atualizado-sem-revisao-declarada.ru.pdf) |
 
 ## Первая формулировка
 
 | Запись | PDF |
 |---|---|
-| Первая формулировка, историческая реконструкция по изображению; исходная дата не установлена | [PDF](primeira-formulacao-reconstrucao-historica.pdf) |
+| Первая формулировка, историческая реконструкция по изображению; исходная дата не установлена | [PDF](primeira-formulacao-reconstrucao-historica.ru.pdf) |
 
 ## Действующие научные оговорки
 

@@ -1,3 +1,8 @@
+**Idiomes:**
+
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
+
 > Traducció al català de [README.md](README.md). L'original en portuguès és l'autoritzat.
 
 # Arxiu històric
@@ -16,32 +21,32 @@ Quant al contingut, s'han preservat les pàgines de cada PDF fornit, normalitzad
 
 | Versió exacta identificada | PDF d'origen # | PDF |
 |---|---:|---|
-| Anàlisi en tres parts - revisió v4 | 02 | [PDF](analise-em-tres-partes-revisao-v4-fonte-02.pdf) |
-| Càlcul en equacions - revisió v4 | 05 | [PDF](calculo-em-equacoes-revisao-v4-fonte-05.pdf) |
-| Càlcul en equacions - revisió v4 | 12 | [PDF](calculo-em-equacoes-revisao-v4-fonte-12.pdf) |
-| Anàlisi en tres parts - revisió v4 | 13 | [PDF](analise-em-tres-partes-revisao-v4-fonte-13.pdf) |
-| Càlculs i equacions - revisió v4 | 08 | [PDF](calculos-e-equacoes-revisao-v4-fonte-08.pdf) |
-| Informe analític - revisió v4 | 14 | [PDF](relatorio-analitico-revisao-v4-fonte-14.pdf) |
+| Anàlisi en tres parts - revisió v4 | 02 | [PDF](analise-em-tres-partes-revisao-v4-fonte-02.ca.pdf) |
+| Càlcul en equacions - revisió v4 | 05 | [PDF](calculo-em-equacoes-revisao-v4-fonte-05.ca.pdf) |
+| Càlcul en equacions - revisió v4 | 12 | [PDF](calculo-em-equacoes-revisao-v4-fonte-12.ca.pdf) |
+| Anàlisi en tres parts - revisió v4 | 13 | [PDF](analise-em-tres-partes-revisao-v4-fonte-13.ca.pdf) |
+| Càlculs i equacions - revisió v4 | 08 | [PDF](calculos-e-equacoes-revisao-v4-fonte-08.ca.pdf) |
+| Informe analític - revisió v4 | 14 | [PDF](relatorio-analitico-revisao-v4-fonte-14.ca.pdf) |
 
 ## Revisió v5
 
 | Versió exacta identificada | PDF d'origen # | PDF |
 |---|---:|---|
-| Anàlisi en tres parts - revisió v5 | 03 | [PDF](analise-em-tres-partes-revisao-v5.pdf) |
-| Càlcul en equacions - revisió v5 | 06 | [PDF](calculo-em-equacoes-revisao-v5.pdf) |
+| Anàlisi en tres parts - revisió v5 | 03 | [PDF](analise-em-tres-partes-revisao-v5.ca.pdf) |
+| Càlcul en equacions - revisió v5 | 06 | [PDF](calculo-em-equacoes-revisao-v5.ca.pdf) |
 
 ## Revisió v3
 
 | Versió exacta identificada | PDF d'origen # | PDF |
 |---|---:|---|
-| Càlcul en equacions - revisió v3 | 04 | [PDF](calculo-em-equacoes-revisao-v3.pdf) |
+| Càlcul en equacions - revisió v3 | 04 | [PDF](calculo-em-equacoes-revisao-v3.ca.pdf) |
 
 ## Revisió v2
 
 | Versió exacta identificada | PDF d'origen # | PDF |
 |---|---:|---|
-| Anàlisi en tres parts - revisió matemàtica v2 | 01 | [PDF](analise-em-tres-partes-revisao-v2.pdf) |
-| Càlcul en equacions - revisió v2 | 11 | [PDF](calculo-em-equacoes-revisao-v2.pdf) |
+| Anàlisi en tres parts - revisió matemàtica v2 | 01 | [PDF](analise-em-tres-partes-revisao-v2.ca.pdf) |
+| Càlcul en equacions - revisió v2 | 11 | [PDF](calculo-em-equacoes-revisao-v2.ca.pdf) |
 
 ## Sense número de revisió declarat
 
@@ -49,23 +54,23 @@ Quant al contingut, s'han preservat les pàgines de cada PDF fornit, normalitzad
 
 | Versió exacta identificada | PDF d'origen # | PDF |
 |---|---:|---|
-| Equacions fonamentals - sense número de revisió declarat | 07 | [PDF](equacoes-fundamentais-sem-revisao-declarada.pdf) |
-| Càlcul sintètic - sense número de revisió declarat | 22 | [PDF](calculo-sintetico-sem-revisao-declarada.pdf) |
-| Càlcul complet - sense número de revisió declarat | 21 | [PDF](calculo-completo-sem-revisao-declarada.pdf) |
-| Model matemàtic - sense número de revisió declarat | 10 | [PDF](modelo-matematico-sem-revisao-declarada.pdf) |
-| Formalització matemàtica - sense número de revisió declarat | 09 | [PDF](formalizacao-matematica-sem-revisao-declarada.pdf) |
-| Model corregit - sense número de revisió declarat | 16 | [PDF](modelo-corregido-sem-revisao-declarada.pdf) |
-| Càlculs corregits - sense número de revisió declarat | 19 | [PDF](calculos-corrigidos-sem-revisao-declarada.pdf) |
-| Càlculs i explicacions - sense número de revisió declarat | 20 | [PDF](calculos-e-explicacoes-sem-revisao-declarada.pdf) |
-| Càlculs purs i explicacions - sense número de revisió declarat | 15 | [PDF](calculos-puros-e-explicacoes-sem-revisao-declarada.pdf) |
-| Anàlisi en tres parts - actualització sense número de revisió declarat | 17 | [PDF](analise-em-tres-partes-atualizada-sem-revisao-declarada.pdf) |
-| Càlcul només en equacions - actualització sense número de revisió declarat | 18 | [PDF](calculo-apenas-equacoes-atualizado-sem-revisao-declarada.pdf) |
+| Equacions fonamentals - sense número de revisió declarat | 07 | [PDF](equacoes-fundamentais-sem-revisao-declarada.ca.pdf) |
+| Càlcul sintètic - sense número de revisió declarat | 22 | [PDF](calculo-sintetico-sem-revisao-declarada.ca.pdf) |
+| Càlcul complet - sense número de revisió declarat | 21 | [PDF](calculo-completo-sem-revisao-declarada.ca.pdf) |
+| Model matemàtic - sense número de revisió declarat | 10 | [PDF](modelo-matematico-sem-revisao-declarada.ca.pdf) |
+| Formalització matemàtica - sense número de revisió declarat | 09 | [PDF](formalizacao-matematica-sem-revisao-declarada.ca.pdf) |
+| Model corregit - sense número de revisió declarat | 16 | [PDF](modelo-corregido-sem-revisao-declarada.ca.pdf) |
+| Càlculs corregits - sense número de revisió declarat | 19 | [PDF](calculos-corrigidos-sem-revisao-declarada.ca.pdf) |
+| Càlculs i explicacions - sense número de revisió declarat | 20 | [PDF](calculos-e-explicacoes-sem-revisao-declarada.ca.pdf) |
+| Càlculs purs i explicacions - sense número de revisió declarat | 15 | [PDF](calculos-puros-e-explicacoes-sem-revisao-declarada.ca.pdf) |
+| Anàlisi en tres parts - actualització sense número de revisió declarat | 17 | [PDF](analise-em-tres-partes-atualizada-sem-revisao-declarada.ca.pdf) |
+| Càlcul només en equacions - actualització sense número de revisió declarat | 18 | [PDF](calculo-apenas-equacoes-atualizado-sem-revisao-declarada.ca.pdf) |
 
 ## Primera formulació
 
 | Registre | PDF |
 |---|---|
-| Primera formulació, reconstrucció històrica a partir de la imatge; data original no establerta | [PDF](primeira-formulacao-reconstrucao-historica.pdf) |
+| Primera formulació, reconstrucció històrica a partir de la imatge; data original no establerta | [PDF](primeira-formulacao-reconstrucao-historica.ca.pdf) |
 
 ## Reserves científiques vigents
 

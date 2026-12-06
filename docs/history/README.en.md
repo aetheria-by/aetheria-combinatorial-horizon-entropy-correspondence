@@ -1,3 +1,8 @@
+**Languages:**
+
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
+
 > English translation of the Portuguese original: [README.md](README.md). The Portuguese text is authoritative.
 
 # Historical archive
@@ -16,32 +21,32 @@ As for content, the pages of each PDF supplied have been preserved, normalised t
 
 | Exact version identified | Source PDF # | PDF |
 |---|---:|---|
-| Analysis in three parts - revision v4 | 02 | [PDF](analise-em-tres-partes-revisao-v4-fonte-02.pdf) |
-| Calculation in equations - revision v4 | 05 | [PDF](calculo-em-equacoes-revisao-v4-fonte-05.pdf) |
-| Calculation in equations - revision v4 | 12 | [PDF](calculo-em-equacoes-revisao-v4-fonte-12.pdf) |
-| Analysis in three parts - revision v4 | 13 | [PDF](analise-em-tres-partes-revisao-v4-fonte-13.pdf) |
-| Calculations and equations - revision v4 | 08 | [PDF](calculos-e-equacoes-revisao-v4-fonte-08.pdf) |
-| Analytical report - revision v4 | 14 | [PDF](relatorio-analitico-revisao-v4-fonte-14.pdf) |
+| Analysis in three parts - revision v4 | 02 | [PDF](analise-em-tres-partes-revisao-v4-fonte-02.en.pdf) |
+| Calculation in equations - revision v4 | 05 | [PDF](calculo-em-equacoes-revisao-v4-fonte-05.en.pdf) |
+| Calculation in equations - revision v4 | 12 | [PDF](calculo-em-equacoes-revisao-v4-fonte-12.en.pdf) |
+| Analysis in three parts - revision v4 | 13 | [PDF](analise-em-tres-partes-revisao-v4-fonte-13.en.pdf) |
+| Calculations and equations - revision v4 | 08 | [PDF](calculos-e-equacoes-revisao-v4-fonte-08.en.pdf) |
+| Analytical report - revision v4 | 14 | [PDF](relatorio-analitico-revisao-v4-fonte-14.en.pdf) |
 
 ## Revision v5
 
 | Exact version identified | Source PDF # | PDF |
 |---|---:|---|
-| Analysis in three parts - revision v5 | 03 | [PDF](analise-em-tres-partes-revisao-v5.pdf) |
-| Calculation in equations - revision v5 | 06 | [PDF](calculo-em-equacoes-revisao-v5.pdf) |
+| Analysis in three parts - revision v5 | 03 | [PDF](analise-em-tres-partes-revisao-v5.en.pdf) |
+| Calculation in equations - revision v5 | 06 | [PDF](calculo-em-equacoes-revisao-v5.en.pdf) |
 
 ## Revision v3
 
 | Exact version identified | Source PDF # | PDF |
 |---|---:|---|
-| Calculation in equations - revision v3 | 04 | [PDF](calculo-em-equacoes-revisao-v3.pdf) |
+| Calculation in equations - revision v3 | 04 | [PDF](calculo-em-equacoes-revisao-v3.en.pdf) |
 
 ## Revision v2
 
 | Exact version identified | Source PDF # | PDF |
 |---|---:|---|
-| Analysis in three parts - mathematical revision v2 | 01 | [PDF](analise-em-tres-partes-revisao-v2.pdf) |
-| Calculation in equations - revision v2 | 11 | [PDF](calculo-em-equacoes-revisao-v2.pdf) |
+| Analysis in three parts - mathematical revision v2 | 01 | [PDF](analise-em-tres-partes-revisao-v2.en.pdf) |
+| Calculation in equations - revision v2 | 11 | [PDF](calculo-em-equacoes-revisao-v2.en.pdf) |
 
 ## No revision number stated
 
@@ -49,23 +54,23 @@ As for content, the pages of each PDF supplied have been preserved, normalised t
 
 | Exact version identified | Source PDF # | PDF |
 |---|---:|---|
-| Fundamental equations - no revision number stated | 07 | [PDF](equacoes-fundamentais-sem-revisao-declarada.pdf) |
-| Synthetic calculation - no revision number stated | 22 | [PDF](calculo-sintetico-sem-revisao-declarada.pdf) |
-| Complete calculation - no revision number stated | 21 | [PDF](calculo-completo-sem-revisao-declarada.pdf) |
-| Mathematical model - no revision number stated | 10 | [PDF](modelo-matematico-sem-revisao-declarada.pdf) |
-| Mathematical formalisation - no revision number stated | 09 | [PDF](formalizacao-matematica-sem-revisao-declarada.pdf) |
-| Corrected model - no revision number stated | 16 | [PDF](modelo-corrigido-sem-revisao-declarada.pdf) |
-| Corrected calculations - no revision number stated | 19 | [PDF](calculos-corrigidos-sem-revisao-declarada.pdf) |
-| Calculations and explanations - no revision number stated | 20 | [PDF](calculos-e-explicacoes-sem-revisao-declarada.pdf) |
-| Pure calculations and explanations - no revision number stated | 15 | [PDF](calculos-puros-e-explicacoes-sem-revisao-declarada.pdf) |
-| Analysis in three parts - update with no revision number stated | 17 | [PDF](analise-em-tres-partes-atualizada-sem-revisao-declarada.pdf) |
-| Calculation in equations only - update with no revision number stated | 18 | [PDF](calculo-apenas-equacoes-atualizado-sem-revisao-declarada.pdf) |
+| Fundamental equations - no revision number stated | 07 | [PDF](equacoes-fundamentais-sem-revisao-declarada.en.pdf) |
+| Synthetic calculation - no revision number stated | 22 | [PDF](calculo-sintetico-sem-revisao-declarada.en.pdf) |
+| Complete calculation - no revision number stated | 21 | [PDF](calculo-completo-sem-revisao-declarada.en.pdf) |
+| Mathematical model - no revision number stated | 10 | [PDF](modelo-matematico-sem-revisao-declarada.en.pdf) |
+| Mathematical formalisation - no revision number stated | 09 | [PDF](formalizacao-matematica-sem-revisao-declarada.en.pdf) |
+| Corrected model - no revision number stated | 16 | [PDF](modelo-corrigido-sem-revisao-declarada.en.pdf) |
+| Corrected calculations - no revision number stated | 19 | [PDF](calculos-corrigidos-sem-revisao-declarada.en.pdf) |
+| Calculations and explanations - no revision number stated | 20 | [PDF](calculos-e-explicacoes-sem-revisao-declarada.en.pdf) |
+| Pure calculations and explanations - no revision number stated | 15 | [PDF](calculos-puros-e-explicacoes-sem-revisao-declarada.en.pdf) |
+| Analysis in three parts - update with no revision number stated | 17 | [PDF](analise-em-tres-partes-atualizada-sem-revisao-declarada.en.pdf) |
+| Calculation in equations only - update with no revision number stated | 18 | [PDF](calculo-apenas-equacoes-atualizado-sem-revisao-declarada.en.pdf) |
 
 ## First formulation
 
 | Record | PDF |
 |---|---|
-| First formulation, historical reconstruction from the image; original date not established | [PDF](primeira-formulacao-reconstrucao-historica.pdf) |
+| First formulation, historical reconstruction from the image; original date not established | [PDF](primeira-formulacao-reconstrucao-historica.en.pdf) |
 
 ## Current scientific caveats
 

@@ -1,9 +1,9 @@
 > **Nota de traducció:** l'original en portuguès és l'autoritat; en cas de divergència, preval el text portuguès.
 >
-> | 🇧🇷 Português | 🇷🇺 Русский | 🇬🇧 English | 🇪🇸 Català |
-> |---|---|---|---|
-> | [Português](2026-12-05-correspondencia-combinatoria-horizonte-entropia.md) | [Русский](2026-12-05-correspondencia-combinatoria-horizonte-entropia.ru.md) | [English](2026-12-05-correspondencia-combinatoria-horizonte-entropia.en.md) | [Català](2026-12-05-correspondencia-combinatoria-horizonte-entropia.ca.md) |
+**Idiomes:**
 
+| 🇧🇷<br>**[Português](2026-12-05-correspondencia-combinatoria-horizonte-entropia.md)** | 🇮🇹<br>**[Italiano](2026-12-05-correspondencia-combinatoria-horizonte-entropia.it.md)** | 🇷🇺<br>**[Русский](2026-12-05-correspondencia-combinatoria-horizonte-entropia.ru.md)** | 🇬🇧<br>**[English](2026-12-05-correspondencia-combinatoria-horizonte-entropia.en.md)** | 🇪🇸<br>**[Català](2026-12-05-correspondencia-combinatoria-horizonte-entropia.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 # Correspondència Combinatòria entre Horitzó i Entropia: el que la correspondència demostra — i el que encara no demostra
 
 ## Anàlisi científica independent

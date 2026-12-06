@@ -1,9 +1,9 @@
 > **Note on language:** Portuguese is the authoritative original. This English version is a translation; in case of any discrepancy, the Portuguese text prevails.
 >
-> | 🇧🇷 Português | 🇷🇺 Русский | 🇬🇧 English | 🇪🇸 Català |
-> |---|---|---|---|
-> | [Português](2026-12-05-correspondencia-combinatoria-horizonte-entropia.md) | [Русский](2026-12-05-correspondencia-combinatoria-horizonte-entropia.ru.md) | [English](2026-12-05-correspondencia-combinatoria-horizonte-entropia.en.md) | [Català](2026-12-05-correspondencia-combinatoria-horizonte-entropia.ca.md) |
+**Languages:**
 
+| 🇧🇷<br>**[Português](2026-12-05-correspondencia-combinatoria-horizonte-entropia.md)** | 🇮🇹<br>**[Italiano](2026-12-05-correspondencia-combinatoria-horizonte-entropia.it.md)** | 🇷🇺<br>**[Русский](2026-12-05-correspondencia-combinatoria-horizonte-entropia.ru.md)** | 🇬🇧<br>**[English](2026-12-05-correspondencia-combinatoria-horizonte-entropia.en.md)** | 🇪🇸<br>**[Català](2026-12-05-correspondencia-combinatoria-horizonte-entropia.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 # Combinatorial Horizon-Entropy Correspondence: what the correspondence demonstrates — and what it does not yet demonstrate
 
 ## Independent scientific analysis

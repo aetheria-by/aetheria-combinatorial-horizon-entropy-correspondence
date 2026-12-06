@@ -1,7 +1,7 @@
 **Языки:**
 
-| 🇧🇷<br>**[Português](README.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
-|:---:|:---:|:---:|:---:|
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 > Перевод с португальского оригинала: [README.md](README.md). Авторитетным является португальский текст.
 
@@ -17,9 +17,9 @@
 
 | Материал | Редактируемый источник | PDF |
 |---|---|---|
-| Вычисления в уравнениях, ревизия 4 | [Markdown](docs/current/calculations-v4.md) | [PDF](docs/current/calculations-v4.pdf) |
-| Анализ в трёх частях, ревизия 4 | [Markdown](docs/current/analysis-v4.md) | [PDF](docs/current/analysis-v4.pdf) |
-| Заметка о динамике, границе и равновесиях | [Markdown](notes/dynamics-boundary-equilibria.md) | — |
+| Вычисления в уравнениях, ревизия 4 | [Markdown](docs/current/calculations-v4.ru.md) | [PDF](docs/current/calculations-v4.ru.pdf) |
+| Анализ в трёх частях, ревизия 4 | [Markdown](docs/current/analysis-v4.ru.md) | [PDF](docs/current/analysis-v4.ru.pdf) |
+| Заметка о динамике, границе и равновесиях | [Markdown](notes/dynamics-boundary-equilibria.ru.md) | — |
 | Избранные численные проверки | [Скрипт Python](src/equilibrium_checks.py) | — |
 
 ## Исторический архив

@@ -1,7 +1,7 @@
-| 🇧🇷 Português | 🇷🇺 Русский | 🇬🇧 English | 🇪🇸 Català |
-|---|---|---|---|
-| [Português](2026-12-05-correspondencia-combinatoria-horizonte-entropia.md) | [Русский](2026-12-05-correspondencia-combinatoria-horizonte-entropia.ru.md) | [English](2026-12-05-correspondencia-combinatoria-horizonte-entropia.en.md) | [Català](2026-12-05-correspondencia-combinatoria-horizonte-entropia.ca.md) |
+**Языки:**
 
+| 🇧🇷<br>**[Português](2026-12-05-correspondencia-combinatoria-horizonte-entropia.md)** | 🇮🇹<br>**[Italiano](2026-12-05-correspondencia-combinatoria-horizonte-entropia.it.md)** | 🇷🇺<br>**[Русский](2026-12-05-correspondencia-combinatoria-horizonte-entropia.ru.md)** | 🇬🇧<br>**[English](2026-12-05-correspondencia-combinatoria-horizonte-entropia.en.md)** | 🇪🇸<br>**[Català](2026-12-05-correspondencia-combinatoria-horizonte-entropia.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 > **Примечание.** Португальский текст является авторитетным оригиналом. Данный русский перевод сохраняет все факты, числа, формулы, оговорки, ссылки и структуру оригинала.
 
 # Комбинаторное соответствие между горизонтом и энтропией: что соответствие демонстрирует — и чего пока не демонстрирует

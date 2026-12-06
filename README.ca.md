@@ -1,7 +1,7 @@
 **Idiomes:**
 
-| 🇧🇷<br>**[Português](README.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
-|:---:|:---:|:---:|:---:|
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 > Traducció al català de [README.md](README.md). L'original en portuguès és l'autoritzat.
 
@@ -17,9 +17,9 @@ Tres inversions de la relació d'àrea es comparen als documents, entre elles la
 
 | Material | Font editable | PDF |
 |---|---|---|
-| Càlculs en equacions, revisió 4 | [Markdown](docs/current/calculations-v4.md) | [PDF](docs/current/calculations-v4.pdf) |
-| Anàlisi en tres parts, revisió 4 | [Markdown](docs/current/analysis-v4.md) | [PDF](docs/current/analysis-v4.pdf) |
-| Nota sobre dinàmica, frontera i equilibris | [Markdown](notes/dynamics-boundary-equilibria.md) | — |
+| Càlculs en equacions, revisió 4 | [Markdown](docs/current/calculations-v4.ca.md) | [PDF](docs/current/calculations-v4.ca.pdf) |
+| Anàlisi en tres parts, revisió 4 | [Markdown](docs/current/analysis-v4.ca.md) | [PDF](docs/current/analysis-v4.ca.pdf) |
+| Nota sobre dinàmica, frontera i equilibris | [Markdown](notes/dynamics-boundary-equilibria.ca.md) | — |
 | Comprovacions numèriques seleccionades | [Script Python](src/equilibrium_checks.py) | — |
 
 ## Arxiu històric

@@ -1,7 +1,7 @@
 **Languages:**
 
-| 🇧🇷<br>**[Português](README.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
-|:---:|:---:|:---:|:---:|
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 > English translation of the Portuguese original: [README.md](README.md). The Portuguese text is authoritative.
 
@@ -17,9 +17,9 @@ The documents compare three inversions of the area relation, including the appro
 
 | Material | Editable source | PDF |
 |---|---|---|
-| Calculations in equations, revision 4 | [Markdown](docs/current/calculations-v4.md) | [PDF](docs/current/calculations-v4.pdf) |
-| Analysis in three parts, revision 4 | [Markdown](docs/current/analysis-v4.md) | [PDF](docs/current/analysis-v4.pdf) |
-| Note on dynamics, boundary and equilibria | [Markdown](notes/dynamics-boundary-equilibria.md) | — |
+| Calculations in equations, revision 4 | [Markdown](docs/current/calculations-v4.en.md) | [PDF](docs/current/calculations-v4.en.pdf) |
+| Analysis in three parts, revision 4 | [Markdown](docs/current/analysis-v4.en.md) | [PDF](docs/current/analysis-v4.en.pdf) |
+| Note on dynamics, boundary and equilibria | [Markdown](notes/dynamics-boundary-equilibria.en.md) | — |
 | Selected numerical checks | [Python script](src/equilibrium_checks.py) | — |
 
 ## Historical archive
