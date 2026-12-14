@@ -17,20 +17,20 @@ The documents compare three inversions of the area relation, including the appro
 
 | Material | Editable source | PDF |
 |---|---|---|
-| Calculations in equations, revision 4 | [Markdown](docs/current/calculations-v4.en.md) | [PDF](docs/current/calculations-v4.en.pdf) |
-| Analysis in three parts, revision 4 | [Markdown](docs/current/analysis-v4.en.md) | [PDF](docs/current/analysis-v4.en.pdf) |
 | Combinatorial correspondence, text, 2026-12-14 | — | [PDF](docs/current/correspondencia-combinatoria-2026-12-14-texto.en.pdf) |
 | Combinatorial correspondence, calculation only, 2026-12-14 | — | [PDF](docs/current/correspondencia-combinatoria-2026-12-14-calculo.en.pdf) |
+| Calculations in equations, revision 4 | [Markdown](docs/current/calculations-v4.en.md) | [PDF](docs/current/calculations-v4.en.pdf) |
+| Analysis in three parts, revision 4 | [Markdown](docs/current/analysis-v4.en.md) | [PDF](docs/current/analysis-v4.en.pdf) |
 | Note on dynamics, boundary and equilibria | [Markdown](notes/dynamics-boundary-equilibria.en.md) | — |
 | Selected numerical checks | [Python script](src/equilibrium_checks.py) | — |
 
 ## Historical archive
 
-The [historical archive index](docs/history/README.md) brings together the 22 versions submitted and the [separate reconstruction of the first formulation](docs/history/primeira-formulacao-reconstrucao-historica.pdf), whose original date has not been established — 23 files in total: 1 reconstruction + 11 with no revision number stated + 2 v2 + 1 v3 + 6 v4 + 2 v5. The order is as follows: first, the reconstruction; then, the documents with no stated number, ordered only by the generation stamp of the source PDFs, as an archival convenience, not as a confirmed revision date; finally, the numbered revisions v2, v3, v4 and v5. "Source PDF #" points to the position in the list of 22 files received, not to a version number. The historical editions preserve the mathematical content of the sources, but they do not replace the current documents. The main documents were revised on 3 December 2026. The technical text is in Portuguese. The script reproduces some numerical values; it does not replace the analytical proofs, nor does it validate a physical interpretation.
+The [historical archive index](docs/history/README.md) brings together the 22 versions submitted and the [separate reconstruction of the first formulation](docs/history/primeira-formulacao-reconstrucao-historica.pdf), whose original date has not been established — 23 files in total: 1 reconstruction + 11 with no revision number stated + 2 v2 + 1 v3 + 6 v4 + 2 v5. The order is as follows: first, the reconstruction; then, the documents with no stated number, ordered only by the generation stamp of the source PDFs, as an archival convenience, not as a confirmed revision date; finally, the numbered revisions v2, v3, v4 and v5. "Source PDF #" points to the position in the list of 22 files received, not to a version number. The historical editions preserve the mathematical content of the sources, but they do not replace the current documents. Revision 4, of 3 December 2026, is historical; the current version is that of 14 December 2026. The technical text is in Portuguese. The script reproduces some numerical values; it does not replace the analytical proofs, nor does it validate a physical interpretation.
 
 ## Current version
 
-The main files belong to **revision 4, of 3 December 2026**; they are more complete than the v5 PDFs of 25 November 2026. Do not use v5 as the main reference. The most recent PDFs are those of 2026-12-14, with text and calculation only, in the five languages.
+The current version is that of **14 December 2026**, with text and calculation only, in the five languages. It is the main reference. Revision 4, of 3 December 2026, and the v5 PDFs, of 25 November 2026, remain as history; do not use either as the main reference.
 
 ## Repository structure
 
@@ -54,7 +54,7 @@ The main files belong to **revision 4, of 3 December 2026**; they are more compl
     └── equilibrium_checks.py
 ```
 
-- `docs/current/` — the main documents, revision 4, in editable Markdown and in PDF. Start here.
+- `docs/current/` — the current version, of 14 December 2026, in PDF with text and calculation only, in the five languages; also the historical revision 4 documents, in editable Markdown and in PDF. Start with the 2026-12-14 version.
 - `docs/history/` — historical archive, 23 files in total. The index is in `docs/history/README.md`. This file does not replace the current series; for the current interpretation, see the limits of interpretation in this README.
 - `notes/dynamics-boundary-equilibria.md` — note on dynamics, boundary and equilibria: there are two exact equilibria, against a single approximate equilibrium; the global count is proved.
 - `src/equilibrium_checks.py` — selected numerical checks. The script reproduces roots, slopes and a boundary coefficient.

@@ -17,20 +17,20 @@ Tres inversions de la relació d'àrea es comparen als documents, entre elles la
 
 | Material | Font editable | PDF |
 |---|---|---|
-| Càlculs en equacions, revisió 4 | [Markdown](docs/current/calculations-v4.ca.md) | [PDF](docs/current/calculations-v4.ca.pdf) |
-| Anàlisi en tres parts, revisió 4 | [Markdown](docs/current/analysis-v4.ca.md) | [PDF](docs/current/analysis-v4.ca.pdf) |
 | Correspondència combinatòria, text, 2026-12-14 | — | [PDF](docs/current/correspondencia-combinatoria-2026-12-14-texto.ca.pdf) |
 | Correspondència combinatòria, només càlcul, 2026-12-14 | — | [PDF](docs/current/correspondencia-combinatoria-2026-12-14-calculo.ca.pdf) |
+| Càlculs en equacions, revisió 4 | [Markdown](docs/current/calculations-v4.ca.md) | [PDF](docs/current/calculations-v4.ca.pdf) |
+| Anàlisi en tres parts, revisió 4 | [Markdown](docs/current/analysis-v4.ca.md) | [PDF](docs/current/analysis-v4.ca.pdf) |
 | Nota sobre dinàmica, frontera i equilibris | [Markdown](notes/dynamics-boundary-equilibria.ca.md) | — |
 | Comprovacions numèriques seleccionades | [Script Python](src/equilibrium_checks.py) | — |
 
 ## Arxiu històric
 
-L'[índex de l'arxiu històric](docs/history/README.md) reuneix les 22 versions enviades i la [reconstrucció separada de la primera formulació](docs/history/primeira-formulacao-reconstrucao-historica.pdf), la data original de la qual no s'ha establert — 23 arxius en total: 1 reconstrucció + 11 sense número de revisió declarat + 2 v2 + 1 v3 + 6 v4 + 2 v5. Aquest és l'ordre: primer, la reconstrucció; després, els documents sense número declarat, ordenats només pel segell de generació dels PDF d'origen, com a conveniència d'arxiu, no com a data confirmada de revisió; finalment, les revisions numerades v2, v3, v4 i v5. «PDF d'origen #» assenyala la posició a la llista de 22 arxius rebuts, no un número de versió. Les edicions històriques preserven el contingut matemàtic de les fonts, però no substitueixen els documents actuals. Els documents principals van ser revisats el 3 de desembre de 2026. El text tècnic és en portuguès. Alguns valors numèrics els reprodueix l'script; no substitueix les demostracions analítiques, ni valida una interpretació física.
+L'[índex de l'arxiu històric](docs/history/README.md) reuneix les 22 versions enviades i la [reconstrucció separada de la primera formulació](docs/history/primeira-formulacao-reconstrucao-historica.pdf), la data original de la qual no s'ha establert — 23 arxius en total: 1 reconstrucció + 11 sense número de revisió declarat + 2 v2 + 1 v3 + 6 v4 + 2 v5. Aquest és l'ordre: primer, la reconstrucció; després, els documents sense número declarat, ordenats només pel segell de generació dels PDF d'origen, com a conveniència d'arxiu, no com a data confirmada de revisió; finalment, les revisions numerades v2, v3, v4 i v5. «PDF d'origen #» assenyala la posició a la llista de 22 arxius rebuts, no un número de versió. Les edicions històriques preserven el contingut matemàtic de les fonts, però no substitueixen els documents actuals. La revisió 4, de 3 de desembre de 2026, és històrica; la versió actual és la del 14 de desembre de 2026. El text tècnic és en portuguès. Alguns valors numèrics els reprodueix l'script; no substitueix les demostracions analítiques, ni valida una interpretació física.
 
 ## Versió actual
 
-Els arxius principals pertanyen a la **revisió 4, de 3 de desembre de 2026**; són més complets que els PDF v5 de 25 de novembre de 2026. No feu servir la v5 com a referència principal. Els PDF més recents són els de 2026-12-14, amb text i només càlcul, en els cinc idiomes.
+La versió actual és la del **14 de desembre de 2026**, amb text i només càlcul, en els cinc idiomes. És la referència principal. La revisió 4, de 3 de desembre de 2026, i els PDF v5, de 25 de novembre de 2026, queden com a història; no feu servir cap dels dos com a referència principal.
 
 ## Estructura del repositori
 
@@ -54,7 +54,7 @@ Els arxius principals pertanyen a la **revisió 4, de 3 de desembre de 2026**; s
     └── equilibrium_checks.py
 ```
 
-- `docs/current/` — els documents principals, revisió 4, són en Markdown editable i en PDF. Comenceu per aquí.
+- `docs/current/` — la versió actual, del 14 de desembre de 2026, en PDF amb text i només càlcul, en els cinc idiomes; també els documents històrics de la revisió 4, en Markdown editable i en PDF. Comenceu per la versió 2026-12-14.
 - `docs/history/` — arxiu històric, 23 arxius en total. L'índex és a `docs/history/README.md`. Aquest arxiu no substitueix la sèrie actual; per a la interpretació vigent, consulteu els límits d'interpretació en aquest README.
 - `notes/dynamics-boundary-equilibria.md` — nota sobre dinàmica, frontera i equilibris: hi ha dos equilibris exactes, contra un únic equilibri aproximat; el recompte global està demostrat.
 - `src/equilibrium_checks.py` — comprovacions numèriques seleccionades. L'script reprodueix arrels, inclinacions i un coeficient de frontera.
