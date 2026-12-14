@@ -19,6 +19,8 @@ The documents compare three inversions of the area relation, including the appro
 |---|---|---|
 | Calculations in equations, revision 4 | [Markdown](docs/current/calculations-v4.en.md) | [PDF](docs/current/calculations-v4.en.pdf) |
 | Analysis in three parts, revision 4 | [Markdown](docs/current/analysis-v4.en.md) | [PDF](docs/current/analysis-v4.en.pdf) |
+| Combinatorial correspondence, text, 2026-12-14 | — | [PDF](docs/current/correspondencia-combinatoria-2026-12-14-texto.en.pdf) |
+| Combinatorial correspondence, calculation only, 2026-12-14 | — | [PDF](docs/current/correspondencia-combinatoria-2026-12-14-calculo.en.pdf) |
 | Note on dynamics, boundary and equilibria | [Markdown](notes/dynamics-boundary-equilibria.en.md) | — |
 | Selected numerical checks | [Python script](src/equilibrium_checks.py) | — |
 
@@ -28,7 +30,7 @@ The [historical archive index](docs/history/README.md) brings together the 22 ve
 
 ## Current version
 
-The main files belong to **revision 4, of 3 December 2026**; they are more complete than the v5 PDFs of 25 November 2026. Do not use v5 as the main reference.
+The main files belong to **revision 4, of 3 December 2026**; they are more complete than the v5 PDFs of 25 November 2026. Do not use v5 as the main reference. The most recent PDFs are those of 2026-12-14, with text and calculation only, in the five languages.
 
 ## Repository structure
 

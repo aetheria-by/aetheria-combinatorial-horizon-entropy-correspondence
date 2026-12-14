@@ -17,6 +17,8 @@ Três inversões da relação de área comparam-se nos documentos, entre elas a 
 |---|---|---|
 | Cálculos em equações, revisão 4 | [Markdown](docs/current/calculations-v4.md) | [PDF](docs/current/calculations-v4.pdf) |
 | Análise em três partes, revisão 4 | [Markdown](docs/current/analysis-v4.md) | [PDF](docs/current/analysis-v4.pdf) |
+| Correspondência combinatória, texto, 2026-12-14 | — | [PDF](docs/current/correspondencia-combinatoria-2026-12-14-texto.pt.pdf) |
+| Correspondência combinatória, só cálculo, 2026-12-14 | — | [PDF](docs/current/correspondencia-combinatoria-2026-12-14-calculo.pt.pdf) |
 | Nota sobre dinâmica, fronteira e equilíbrios | [Markdown](notes/dynamics-boundary-equilibria.md) | — |
 | Checagens numéricas selecionadas | [Script Python](src/equilibrium_checks.py) | — |
 
@@ -26,7 +28,7 @@ O [índice do arquivo histórico](docs/history/README.md) reúne as 22 versões 
 
 ## Versão atual
 
-À **revisão 4, de 3 de dezembro de 2026**, pertencem os arquivos principais; são mais completos que os PDFs v5 de 25 de novembro de 2026. Não use a v5 como referência principal.
+À **revisão 4, de 3 de dezembro de 2026**, pertencem os arquivos principais; são mais completos que os PDFs v5 de 25 de novembro de 2026. Não use a v5 como referência principal. Os PDFs mais recentes são os de 2026-12-14, com texto e só cálculo, nos cinco idiomas.
 
 ## Estrutura do repositório
 

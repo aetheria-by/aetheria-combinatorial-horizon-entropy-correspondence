@@ -19,6 +19,8 @@ Nei documenti si confrontano tre inversioni della relazione di area, tra cui la 
 |---|---|---|
 | Calcoli in equazioni, revisione 4 | [Markdown](docs/current/calculations-v4.it.md) | [PDF](docs/current/calculations-v4.it.pdf) |
 | Analisi in tre parti, revisione 4 | [Markdown](docs/current/analysis-v4.it.md) | [PDF](docs/current/analysis-v4.it.pdf) |
+| Corrispondenza combinatoria, testo, 2026-12-14 | — | [PDF](docs/current/correspondencia-combinatoria-2026-12-14-texto.it.pdf) |
+| Corrispondenza combinatoria, solo calcolo, 2026-12-14 | — | [PDF](docs/current/correspondencia-combinatoria-2026-12-14-calculo.it.pdf) |
 | Nota su dinamica, frontiera ed equilibri | [Markdown](notes/dynamics-boundary-equilibria.it.md) | — |
 | Verifiche numeriche selezionate | [Script Python](src/equilibrium_checks.py) | — |
 
@@ -28,7 +30,7 @@ L'[indice dell'archivio storico](docs/history/README.md) riunisce le 22 versioni
 
 ## Versione attuale
 
-I file principali appartengono alla **revisione 4, del 3 dicembre 2026**; sono più completi dei PDF v5 del 25 novembre 2026. Non usare la v5 come riferimento principale.
+I file principali appartengono alla **revisione 4, del 3 dicembre 2026**; sono più completi dei PDF v5 del 25 novembre 2026. Non usare la v5 come riferimento principale. I PDF più recenti sono quelli del 2026-12-14, con testo e solo calcolo, nelle cinque lingue.
 
 ## Struttura del repository
 

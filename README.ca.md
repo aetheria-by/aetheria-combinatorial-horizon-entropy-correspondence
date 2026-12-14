@@ -19,6 +19,8 @@ Tres inversions de la relació d'àrea es comparen als documents, entre elles la
 |---|---|---|
 | Càlculs en equacions, revisió 4 | [Markdown](docs/current/calculations-v4.ca.md) | [PDF](docs/current/calculations-v4.ca.pdf) |
 | Anàlisi en tres parts, revisió 4 | [Markdown](docs/current/analysis-v4.ca.md) | [PDF](docs/current/analysis-v4.ca.pdf) |
+| Correspondència combinatòria, text, 2026-12-14 | — | [PDF](docs/current/correspondencia-combinatoria-2026-12-14-texto.ca.pdf) |
+| Correspondència combinatòria, només càlcul, 2026-12-14 | — | [PDF](docs/current/correspondencia-combinatoria-2026-12-14-calculo.ca.pdf) |
 | Nota sobre dinàmica, frontera i equilibris | [Markdown](notes/dynamics-boundary-equilibria.ca.md) | — |
 | Comprovacions numèriques seleccionades | [Script Python](src/equilibrium_checks.py) | — |
 
@@ -28,7 +30,7 @@ L'[índex de l'arxiu històric](docs/history/README.md) reuneix les 22 versions 
 
 ## Versió actual
 
-Els arxius principals pertanyen a la **revisió 4, de 3 de desembre de 2026**; són més complets que els PDF v5 de 25 de novembre de 2026. No feu servir la v5 com a referència principal.
+Els arxius principals pertanyen a la **revisió 4, de 3 de desembre de 2026**; són més complets que els PDF v5 de 25 de novembre de 2026. No feu servir la v5 com a referència principal. Els PDF més recents són els de 2026-12-14, amb text i només càlcul, en els cinc idiomes.
 
 ## Estructura del repositori
 
